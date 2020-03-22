@@ -5,6 +5,7 @@ Kibble is an important part of the ZAWA mod. It's used to tame wild animals, and
 This Kibble won't tame any animals, because all animals eat different things! To make special kibbles for each animal, put your basic Kibble in a crafting bench with...
 
 1. ...**Raw Salmon, Raw Beef, Raw Chicken, and Potato** - OR - **Raw Salmon, Raw Beef, Melon Slice, and Potato** in the crafting grid with a regular Kibble.
+
 ![](https://i.imgur.com/uSasmnu.png)
 
 You can check which kibble each animal needs to be tamed in the Animal Data Book or on their wiki page. Some of them are self-explanatory, but it's always good to double check!
