@@ -40,7 +40,7 @@ This Kibble won't tame any animals, because all animals eat different things. To
 
 ![](https://i.imgur.com/DmEmvy5.png)
 
-10. ...*2x Raw Fish, Sugar, Raw Salmon, and Kibble** for **Cetacean Kibble.** This Kibble is used for dolphins and whales.
+10. ...**2x Raw Fish, Sugar, Raw Salmon, and Kibble** for **Cetacean Kibble.** This Kibble is used for dolphins and whales.
 
 ![](https://i.imgur.com/XKTVFwG.png)
 
