@@ -1,0 +1,1 @@
+Welcome to the Zoo and Wild Animals mod! If you need help finding information, this is the place to be: you can find most of this information in-game using the Animal Data Book or the Exploration guide as well.
