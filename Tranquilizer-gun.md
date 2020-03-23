@@ -1,4 +1,4 @@
-The **Tranquilizer Gun** is a weapon used to subdue wild animals for capture. It requires Tranquilizer Darts as ammunition.
+The **Tranquilizer Gun** is a weapon used to subdue wild animals for capture. It requires Tranquilizer Darts as ammunition. The gun has 384 durability.
 
 To use the tranquilizer gun, right-click and aim like a vanilla bow. 
 
