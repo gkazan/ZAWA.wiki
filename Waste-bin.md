@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/4gARJAA.png)
-_(_(build by Lysaell)_)_
+_(build by Lysaell)_
 
 The **Waste Bin** is a decorative block. 
 
