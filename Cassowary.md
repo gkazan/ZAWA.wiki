@@ -11,6 +11,8 @@ Cassowaries are considered [activity level].
 ### Spawning
 Without additional mods installed, cassowaries will spawn in **jungle and swampland** biomes, including hills and mutated variants. Cassowaries will spawn in a group of at least 2 and at most 4.
 
+With other biome mods installed, cassowaries will, by default, spawn in similar jungle, forest and swamp biomes.
+
 ### Care
 Tamed cassowaries can use the Brush, Ball, Tire Swing and Enrichment Ball enrichments.
 
