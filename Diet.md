@@ -9,7 +9,7 @@ The diet types currently implemented are:
 * [Frugivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Frugivore-diet)
 * [Grazer](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
 * [Herbivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Herbivore-diet)
-* Insectivore
+* [Insectivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Insectivore)
 * Kelp specialist
 * Large carnivore
 * Leaf-eater
