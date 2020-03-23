@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/trvPZck.png)
 _(exhibit by TheCaptain13)_
 
-Cassowaries are large rattite (flightless) birds native to Australia. In ZAWA, they spawn in forest and jungle biomes. No wild mobs will prey on cassowaries.
+Cassowaries are large rattite (flightless) birds native to Australia. In ZAWA, they spawn in forest and jungle biomes. No mobs prey on wild cassowaries.
 
 ### Summary
 Cassowaries are tamed with Bird Kibble and bred with Bird Vials.
