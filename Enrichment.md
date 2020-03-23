@@ -1,4 +1,4 @@
-**Enrichment** is an animal care mechanic in ZAWA. 
+**Enrichment** is an animal care mechanic in ZAWA. Like hunger and thirst, enrichment has 20 "points" in the data book that can be added to or depleted.
 
 ![](https://i.imgur.com/vGUli1A.png)
 
