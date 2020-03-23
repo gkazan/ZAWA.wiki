@@ -7,9 +7,12 @@
 * Other useful mods
 
 **Helpful items**
-* [Guide books](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books)
-* [Tranquilizer gun](https://github.com/0SoggyMustache0/ZAWA/wiki/Tranquilizer-gun)
 * [Animal net](https://github.com/0SoggyMustache0/ZAWA/wiki/Animal-net)
+* [Guide books](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books)
+* [Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Kibble)
+* [Tranquilizer gun](https://github.com/0SoggyMustache0/ZAWA/wiki/Tranquilizer-gun)
+* [Rifle]
+
 
 **Zoo blocks**
 
