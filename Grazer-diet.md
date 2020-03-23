@@ -1,4 +1,4 @@
-**Grazer** is a herbivore diet type.
+**Grazer** is a type of herbivore [diet](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet).
 
 ![](https://i.imgur.com/ov4UVrT.png)
 
