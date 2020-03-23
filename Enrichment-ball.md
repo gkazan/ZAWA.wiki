@@ -5,4 +5,23 @@ To craft the enrichment ball, you will need **4x Stick and a Hay Bale.**
 ![](https://i.imgur.com/XzX6seJ.png)
 
 The enrichment ball is usable by:
+* African elephant
+* American bison
+* Asian elephant
+* [Cassowary](https://github.com/0SoggyMustache0/ZAWA/wiki/Cassowary)
+* Common chimpanzee
+* Black rhinoceros
+* Black spider monkey
+* Brazilian tapir
+* Gaur
+* Grevy's zebra
+* Moose
+* Nile hippopotamus
+* Okapi
+* Pygmy hippopotamus
+* Red kangaroo
+* Reticulated giraffe
+* Sumatran rhinoceros
+* Western lowland gorilla
+
 
