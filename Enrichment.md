@@ -21,6 +21,7 @@ There are three types of enrichment items: **items,** **blocks** and **entities.
 * Tire swing
 
 **Enrichment entities**
+* Ball
 * Salt lick
 * Zebra pinata
 * Whale floater
