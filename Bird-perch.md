@@ -7,6 +7,7 @@ To craft the bird perch, you will need **3x Stick and Wood.**
 When used, the bird perch will provide 1 enrichment. 
 
 The bird perch is usable by:
+* Cockatoo
 * Great horned owl
 * Macaw
 * Toucan
