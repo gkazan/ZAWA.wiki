@@ -6,6 +6,9 @@ Bear kibble is crafted with **Raw Salmon, Raw Beef, Raw Chicken, Potato and Kibb
 
 Bear kibble can also be crafted into a **Bear Vial** with a bottle of water.
 
-Bear kibble is used to tame:
-*
+Bear kibble can be used to tame:
+* Coatimundi
+* Grizzly bear
+* Polar bear
+* Red panda
 
