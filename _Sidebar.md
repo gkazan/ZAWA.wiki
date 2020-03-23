@@ -9,6 +9,7 @@
 **Helpful items**
 * [Guide books](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books)
 * Tranquilizer gun
+* [Animal net] (https://github.com/0SoggyMustache0/ZAWA/wiki/Animal-net)
 
 **Zoo blocks**
 
