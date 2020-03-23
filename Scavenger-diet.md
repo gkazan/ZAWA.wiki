@@ -1,4 +1,4 @@
-**Scavenger** is a specialist, carrion-eating carnivore [diet](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet) type.
+**Scavenger** is an opportunist carnivore [diet](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet) type.
 
 ![](https://i.imgur.com/aDiXwmv.png)
 
