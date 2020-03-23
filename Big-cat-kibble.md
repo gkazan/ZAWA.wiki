@@ -1,6 +1,6 @@
 **Big Cat Kibble** is a special [kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Kibble) used to tame animals.
 
-Big cat kibble is crafted with **Raw Chicken, Raw Beef, Raw Pork, Raw Fish and Kibble** or **Raw Beef, Raw Salmon, Raw Pork, Raw Chicken and Kibble.*
+Big cat kibble is crafted with **Raw Chicken, Raw Beef, Raw Pork, Raw Fish and Kibble** or **Raw Beef, Raw Salmon, Raw Pork, Raw Chicken and Kibble.**
 
 ![](https://i.imgur.com/g6fj5Om.png)
 
