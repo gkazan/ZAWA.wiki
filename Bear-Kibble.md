@@ -1,4 +1,4 @@
-**Bear Kibble** is a special kibble used to tame animals.
+**Bear Kibble** is a special [kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Kibble) used to tame animals.
 
 Bear kibble is crafted with **Raw Salmon, Raw Beef, Raw Chicken, Potato and Kibble** or **Raw Salmon, Raw Beef, Melon Slice, Potato and Kibble.**
 
