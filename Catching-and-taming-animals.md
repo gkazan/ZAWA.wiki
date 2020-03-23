@@ -1,0 +1,1 @@
+To catch and bring animals back to your zoo, you will need an Animal Net, and for large, dangerous animals, a Tranquilizer Gun.
