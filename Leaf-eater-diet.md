@@ -1,6 +1,6 @@
 **Leaf-eater** is a specialist herbivore [diet](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet) type.
 
-![](https://i.imgur.com/j5WDJqx.png)
+![](https://i.imgur.com/T8yQQvy.png)
 
 Leaf-eater animals eat foliage, exclusively. 
 
