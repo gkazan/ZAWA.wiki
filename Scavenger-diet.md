@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/aDiXwmv.png)
 
-Scavenger animals eat most meat items, as well as food many other animals would refuse to touch, like rotten flesh.
+Scavenger animals eat most meat items, as well as food many other animals won't, like rotten flesh.
 
 Without additional mods, scavenger animals can eat **bones, rotten flesh, raw beef, raw pork, raw chicken, raw rabbit, raw mutton, rabbit feet, eggs, raw large meat, raw carnivore meat, raw bushmeat, raw cetacean meat, raw reptile meat, raw bird meat, raw frog legs, and raw rats.**
 
