@@ -1,4 +1,4 @@
-***Diet*** is the trait that dictates what foods an animal can eat. Most animals can generally be classified as carnivores, herbivores, omnivores, or specialists. However, there are several sub-types: for example, not every herbivore will eat every plant.
+**Diet** is the trait that dictates what foods an animal can eat. Most animals can generally be classified as carnivores, herbivores, omnivores, or specialists. However, there are several sub-types: for example, not every herbivore will eat every plant.
 
 The animal data book will show an animal's diet type, and the second page will show all of the items it can eat. 
 
