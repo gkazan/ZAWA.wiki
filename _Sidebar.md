@@ -2,7 +2,8 @@
 
 **Getting started**
 * Catching and taming animals
-* Food, water and enrichment
+* Food and water
+* Enrichment
 * [Animal diets](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet)
 * Other useful mods
 
