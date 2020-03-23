@@ -1,3 +1,5 @@
+![](https://i.imgur.com/5d0mmpN.png)
+_(build by Lysaell)_
 Most zoo bar blocks have a complimentary door and trapdoor block.
 
 All of these doors are functional. Even though all of them are made of metal, they do not require a redstone signal to open.
