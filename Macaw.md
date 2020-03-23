@@ -7,7 +7,7 @@ Macaws are considered [activity level].
 
 Tamed macaws can use the Brush, Ball, Tire Swing and Bird Perch enrichments. 
 
-Macaws eat a Parrot-type diet.
+Macaws eat a [Parrot-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Parrot-diet) diet.
 
 ### Variants
 As of 2.0, macaws have six species variants. These are scarlet (variant 0), hyacinth (variant 1), blue and gold (variant 2), catalina (variant 3), spix (variant 4), red-shouldered (variant 5) and military (variant 6).
