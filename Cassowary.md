@@ -8,6 +8,8 @@ Cassowaries are tamed with [Bird Kibble](https://github.com/0SoggyMustache0/ZAWA
 
 Cassowaries are considered [activity level]. 
 
+### Care
+
 Tamed cassowaries can use the Brush, Ball, Tire Swing and Enrichment Ball enrichments.
 
 Cassowaries eat a [Frugivore-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Frugivore-diet)
