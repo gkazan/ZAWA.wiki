@@ -27,7 +27,7 @@ By default, players will be given an **Animal Care Guide** on joining a new worl
 The **Exploration Guide** will show players where to find certain animals and mobs. On the left menu, you can select a biome, and be shown all of the ZAWA animals and NPCs that spawn there. If you have add-on mods, like Natural Fauna or Lil' Critters, it will show those animals, too.
 
 ![](https://i.imgur.com/fJv6NW1.png)
-_Note: the Biomes O' Plenty Mod is installed in this screenshot_
+_Note: the Biomes O' Plenty Mod is installed in this screenshot. The Exploration Guide is compatible with some biome mods._
 
 When you over over an animal spawn egg, there will be three numbers shown. These represent Weight, Minimum Spawn, and Maximum spawn. 
 
