@@ -16,7 +16,7 @@ To craft 12 wired fences, you need **5x iron**.
 
 ![](https://i.imgur.com/yuiUgBt.png)
 
-###Bar fence
+### Bar fence
 **Bar Fences** look like green metal versions of the steel bars. They match well with other green ZAWA decor and look nice in decorative zoo entrances.
 
 To craft bar fences, place a Steel Bar fence in the crafting grid with green dye.
