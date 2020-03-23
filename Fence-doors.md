@@ -1,0 +1,9 @@
+Most zoo bar blocks have a complimentary door and trapdoor block.
+
+All of these doors are functional. Even though all of them are made of metal, they do not require a redstone signal to open.
+
+To craft 3 fence doors, you need to use **6x fence.**
+
+![](https://i.imgur.com/Vdq34mP.png)
+
+Trapdoors are not currently available in version 2.0.0.
