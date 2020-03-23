@@ -6,11 +6,22 @@ Enrichment isn't totally necessary for animals, and they can survive without it.
 
 For example, a harpy eagle that eats a raw chicken should gain 2 hunger points, but if it is low on enrichment, it will only gain 1. Keeping your animals busy with enrichment items means you have to feed them less often and use up less food.
 
-There are two types of enrichment items: **blocks** and **entities.** By default, animals will look for enrichment blocks within 10 blocks of themselves. They will use enrichment entities as soon as they detect them.
+There are three types of enrichment items: **items,** **blocks** and **entities.** By default, animals will look for enrichment blocks within 10 blocks of themselves. They will use enrichment entities as soon as they detect them. Items have to be used on the animal by the player.
 
 ### Enrichment items
 
+**Enrichment tools**
+* Brush
+
 **Enrichment blocks**
+* Bird perch
+* Enrichment ball
+* Heat lamp
+* Scratching post
+* Tire swing
 
 **Enrichment entities**
+* Salt lick
+* Zebra pinata
+* Whale floater
 
