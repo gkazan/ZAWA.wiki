@@ -4,7 +4,7 @@
 
 As well as eating wheat and some fruit, grazing animals can eat off of grass blocks like vanilla sheep.
 
-In vanilla minecraft, grazing animals can eat melon, hay, hay bales, pumpkins, and graze on fresh grass.
+Without additional mods, grazing animals can eat **melon, hay, hay bales, pumpkins, and graze on fresh grass.**
 
 Grazing animals are usually large herbivores. The grazing animals in ZAWA are currently:
 * American bison
