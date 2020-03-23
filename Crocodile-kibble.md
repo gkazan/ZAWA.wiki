@@ -8,4 +8,5 @@ Crocodile kibble can also be crafted into a **Crocodile Vial** with a bottle of 
 
 Crocodile kibble can be used to tame:
 * Indian gharial
+* Japanese giant salamander
 * Komodo dragon
