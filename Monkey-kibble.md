@@ -10,3 +10,4 @@ Monkey kibble can be used to tame:
 * Black spider monkey
 * Koala
 * Lion tamarin
+* Three-toed sloth
