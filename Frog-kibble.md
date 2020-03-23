@@ -8,6 +8,7 @@ Frog kibble can also be crafted into a **Frog Vial** with a bottle of water.
 
 Frog kibble can be used to tame:
 * Indian pangolin
+* Long-beaked echidna
 * Meerkat
 * Platypus
 * Tree frog
