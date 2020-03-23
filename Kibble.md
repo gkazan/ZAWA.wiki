@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/DdjyQN1.png)
 
-This Kibble won't tame any animals, because all animals eat different things. To modify kibbles for each animal...
+This Kibble won't tame any animals, because all animals eat different things. To make kibble for different animals, you can craft it with other foods.
 
 1. ...**Raw Salmon, Raw Beef, Raw Chicken, Potato and Kibble** - OR - **Raw Salmon, Raw Beef, Melon Slice, Potato and Kibble** for **Bear Kibble**. This Kibble is used for bears and omnivorous animals.
 
