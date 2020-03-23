@@ -1,4 +1,4 @@
-The **Bird Perch** is an enrichment block. It is a tree branch mounted onto a grass stand for small birds to land on.
+The **Bird Perch** is an [enrichment](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment) block.
 
 To craft the bird perch, you will need **3x Stick and Wood.**
 
