@@ -1,8 +1,14 @@
-Giving your animals **food and clean water** is an important part of having a zoo. Animals cannot survive without these two things. Both hunger and thirst values have 20 "points."
+Giving your animals **food and clean water** is an important part of animal care. Animals cannot survive without these two things. Both hunger and thirst values have 20 "points." If either of these values drop to zero, the animal will die. 
+
+This can be changed or turned off in the config files.
 
 ![](https://i.imgur.com/vGUli1A.png)
 
 ### Food and hunger
+
+All ZAWA animals have different [diets](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet) and can eat from a different variety of food. The most reliable way to keep animals fed is to place a [Food Barrel](https://github.com/0SoggyMustache0/ZAWA/wiki/Food-Barrel) with something they can eat, and to keep it regularly stocked. 
+
+Food an animal eats holds the same hunger or "shank" value as it would for a player. [Enrichment](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment0) factors into this, however, and a bored and unhappy animal will receive half of the food points it normally would from eating.
 
 An animal's current hunger can be seen in the [data book](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books#data-book) on the red meter. 
 
