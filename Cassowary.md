@@ -9,6 +9,3 @@ Cassowaries are tamed with [Bird Kibble](https://github.com/0SoggyMustache0/ZAWA
 Tamed cassowaries can use the Brush, Ball, Tire Swing and Enrichment Ball enrichments.
 
 Cassowaries eat a Frugivore-type diet.
-
-### Trivia
-Cassowaries are some of the biggest birds in the world, but are strictly herbivorous. They can eat lots of plants and fruit that are too toxic for other animals, like the bright blue cassowary plum, which is named after them. 
