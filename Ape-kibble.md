@@ -2,7 +2,7 @@
 
 Ape kibble is crafted with **Sugar, Seeds, Apple, Melon and Kibble.**
 
-![](https://i.imgur.com/uSasmnu.png)
+![](https://i.imgur.com/okHlu0s.png)
 
 Ape kibble can also be crafted into an **Ape Vial** with a bottle of water.
 
