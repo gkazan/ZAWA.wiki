@@ -2,7 +2,7 @@
 
 Excluding the powder fence and electric fences, like vanilla fences and cobblestone walls, their hitbox is 1 1/2 blocks tall, so players and animals cannot jump over them.
 
-All bars excluding electric fences also have **[matching doors](https://github.com/0SoggyMustache0/ZAWA/wiki/Bars)** and **[grates]()**
+All bars, excluding electric, fences also have **[matching doors](https://github.com/0SoggyMustache0/ZAWA/wiki/Fence-doors)** and **[grates.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bar-grates)**
 
 ### Steel bars
 **Steel Bars** are similar to vanilla iron bars, but are thinner and cleaner. 
