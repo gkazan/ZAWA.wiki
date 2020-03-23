@@ -1,4 +1,4 @@
-The **Frugivore** diet is a type of herbivore [diet](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet).
+**Frugivore** is a type of herbivore [diet](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet).
 
 ![](https://i.imgur.com/CuSoSP9.png)
 
