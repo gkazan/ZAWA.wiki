@@ -21,4 +21,4 @@ The diet types currently implemented are:
 * Small carnivore
 * Wood-eater
 
-_Note to addon creators: there are several unlisted, currently unused diet types prepared and registered for other specialized animals._
+_Note to addon creators: there are several unlisted, currently unused diet types prepared and registered for hypothetical addon animals._
