@@ -1,4 +1,4 @@
-The Animal Tracker is a device used to monitor your tamed animals' status.
+The **Animal Tracker** is a device used to monitor your tamed animals' status.
 
 ![](https://i.imgur.com/PVnBf9g.png)
 
