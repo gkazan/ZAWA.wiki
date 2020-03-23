@@ -14,9 +14,9 @@ There are three types of enrichment items: **items,** **blocks** and **entities.
 * Brush
 
 **Enrichment blocks**
-* Bird perch
-* Enrichment ball
-* Heat lamp
+* [Bird perch](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-perch)
+* [Enrichment ball](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment-ball)
+* [Heat lamp](https://github.com/0SoggyMustache0/ZAWA/wiki/Heat-lamp)
 * Scratching post
 * Tire swing
 
