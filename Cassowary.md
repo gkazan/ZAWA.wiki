@@ -12,4 +12,4 @@ Tamed cassowaries can use the Brush, Ball, Tire Swing and Enrichment Ball enrich
 
 Cassowaries eat a Frugivore-type diet.
 
-###Drops
+### Drops
