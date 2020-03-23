@@ -7,6 +7,7 @@ Bird kibble is crafted with **2x Seeds, Apple, Carrot and Kibble.**
 Bird kibble can also be crafted into a **Bird Vial** with a bottle of water.
 
 Bird kibble can be used to tame:
+* Albatross
 * Cockatoo
 * Cassowary
 * Frigatebird
