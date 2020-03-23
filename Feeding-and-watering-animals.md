@@ -11,3 +11,9 @@ Food an animal eats holds the same hunger or "shank" value as it would for a pla
 An animal's current hunger can be seen in the [data book](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books#data-book) on the red meter. 
 
 ### Water and thirst
+
+Tamed animals will search within 10 blocks of themselves for a water source to drink at. Animals drinking will not deplete a water block. 
+
+An animal's current thirst can be seen in [data book](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books#data-book) on the blue meter.
+
+Currently, the only way to give animals water is to have a water source block in their enclosure. There is a planned water dish in the future for smaller animals.
