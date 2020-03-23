@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/ov4UVrT.png)
 
-As well as eating wheat and some fruit as a treat, grazing animals can eat off of grass blocks like vanilla sheep.
+As well as eating wheat and some fruit, grazing animals can eat off of grass blocks like vanilla sheep.
 
 In vanilla minecraft, grazing animals can eat melon, hay, hay bales, pumpkins, and graze on fresh grass.
 
