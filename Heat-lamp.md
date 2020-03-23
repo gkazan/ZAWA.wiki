@@ -7,11 +7,13 @@ To craft the heat lamp, you will need **5x Iron Ingot, String and a Redstone Lam
 ![](https://i.imgur.com/Evh03TO.png)
 
 The heat lamp is usable by:
+* Fiji banded iguana
 * Galapagos tortoise
 * Gila monster
 * Green anaconda
 * Japanese giant salamander
 * Komodo dragon
 * Marine iguana
+* Rattlesnake
 
 
