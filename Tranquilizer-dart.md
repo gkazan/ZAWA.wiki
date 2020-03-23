@@ -1,4 +1,4 @@
-**Tranquilizer Darts** are used as ammunition for the [tranquilizer gun](https://github.com/0SoggyMustache0/ZAWA/wiki/Tranquilizer-gun). 
+**Tranquilizer Darts** are used as ammunition for the [Tranquilizer Gun](https://github.com/0SoggyMustache0/ZAWA/wiki/Tranquilizer-gun). 
 
 Shooting an animal with a tranquilizer dart applies 200 ticks (10 seconds) of Slowness and puts them to sleep for 1000 ticks (50 seconds.) Tranquilizing Protective or Aggressive animals is necessary to catch them in the Animal Net.
 
