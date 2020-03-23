@@ -2,7 +2,7 @@
 
 The second page of the [Data Book](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books#data-book) will show all of the items an animal can eat. 
 
-As of version 2.0, ZAWA diets **no longer use forge ore dictionaries.** However, it does have specialized support for [Harvestcraft,](https://harvestcraftmod.fandom.com/wiki/HarvestCraft_Wiki) [Edible Bugs](https://www.curseforge.com/minecraft/mc-mods/edible-bugs), Zoocraft Discoveries and [Aquaculture.](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
+As of version 2.0, ZAWA diets **no longer use forge ore dictionaries.** However, it does have specialized support for other mods: see our page on other mods here.
 
 The diet types currently implemented are:
 * [Eucalyptus](https://github.com/0SoggyMustache0/ZAWA/wiki/Eucalyptus-diet)
@@ -18,7 +18,7 @@ The diet types currently implemented are:
 * [Scavenger](https://github.com/0SoggyMustache0/ZAWA/wiki/Scavenger-diet)
 * [Sea turtle](https://github.com/0SoggyMustache0/ZAWA/wiki/Sea-turtle-diet)
 * [Shellfish](https://github.com/0SoggyMustache0/ZAWA/wiki/Shellfish-diet)
-* Small carnivore
-* Wood-eater
+* [Small Carnivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Small-carnivore-diet)
+* [Wood-eater](https://github.com/0SoggyMustache0/ZAWA/wiki/Wood-eater-diet)
 
 _Note to addon creators: there are several unlisted, currently unused diet types prepared and registered for hypothetical addon animals._
