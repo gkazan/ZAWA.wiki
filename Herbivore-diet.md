@@ -1,4 +1,4 @@
-**Herbivore** is the general plant-eating diet type. There are several other different herbivore types, but they tend to be a little more specific.
+**Herbivore** is the general plant-eating [diet](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet) type. There are several other different herbivore types, but they tend to be a little more specific.
 
 ![](https://i.imgur.com/j5WDJqx.png)
 
