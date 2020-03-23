@@ -17,3 +17,4 @@
 **NPCs**
 
 **Animals**
+* [Macaw](https://github.com/0SoggyMustache0/ZAWA/wiki/Macaw)
