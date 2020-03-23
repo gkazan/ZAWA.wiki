@@ -10,14 +10,14 @@ The diet types currently implemented are:
 * [Grazer](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
 * [Herbivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Herbivore-diet)
 * [Insectivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Insectivore)
-* Kelp specialist
-* Large carnivore
-* Leaf-eater
-* Parrot
-* Piscivore
-* Scavenger
-* Sea turtle
-* Shellfish
+* [Kelp specialist](https://github.com/0SoggyMustache0/ZAWA/wiki/Kelp-specialist-diet)
+* [Large carnivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Large-carnivore-diet)
+* [Leaf-eater](https://github.com/0SoggyMustache0/ZAWA/wiki/Leaf-eater-diet)
+* [Parrot](https://github.com/0SoggyMustache0/ZAWA/wiki/Parrot-diet)
+* [Piscivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Piscivore-diet)
+* [Scavenger](https://github.com/0SoggyMustache0/ZAWA/wiki/Scavenger-diet)
+* [Sea turtle](https://github.com/0SoggyMustache0/ZAWA/wiki/Sea-turtle-diet)
+* [Shellfish](https://github.com/0SoggyMustache0/ZAWA/wiki/Shellfish-diet)
 * Small carnivore
 * Wood-eater
 
