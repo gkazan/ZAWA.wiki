@@ -21,6 +21,6 @@ From here, you can craft:
 * [Tortoise kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Tortoise-kibble)
 * [Ungulate kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble)
 
-You can check which kibble each animal needs to be tamed in the **Animal Data Book** or on their wiki page. Some of them are self-explanatory, but it's always good to double check.
+You can check which kibble each animal needs to be tamed in the **[Animal Data Book](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books#data-book)** or on their wiki page. Some of them are self-explanatory, but it's always good to double check.
 
 Kibbles are also used to craft **Breeding Vials**. To craft a breeding vial, place a specific **Kibble** and a **Water Bottle** in the crafting grid. Note that JEI/Just Enough Items mod will incorrectly tell you to use an Uncraftable Potion instead of a water bottle.
