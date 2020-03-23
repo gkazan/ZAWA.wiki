@@ -10,6 +10,6 @@ Cassowaries are considered [activity level].
 
 Tamed cassowaries can use the Brush, Ball, Tire Swing and Enrichment Ball enrichments.
 
-Cassowaries eat a Frugivore-type diet.
+Cassowaries eat a [Frugivore-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Frugivore-diet)
 
 ### Drops
