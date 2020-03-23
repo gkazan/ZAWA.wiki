@@ -1,3 +1,5 @@
+![](https://i.imgur.com/4gARJAA.png)
+
 The **Waste Bin** is a decorative block. 
 
 To craft the waste bin, you will need **4x Wood Planks and 5x Iron Ingot.**
