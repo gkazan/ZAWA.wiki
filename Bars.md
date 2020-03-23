@@ -2,14 +2,14 @@
 
 Excluding the powder fence, like vanilla fences and cobblestone walls, their hitbox is 1 1/2 blocks tall, so players and animals cannot jump over them.
 
-###Steel bars
+### Steel bars
 **Steel Bars** are similar to vanilla iron bars, but are thinner and cleaner. 
 
 To craft 12 steel bars, you need **7x Iron.**
 
 ![](https://i.imgur.com/JwB57uE.png)
 
-###Wired fence
+### Wired fence
 **Wired Fences*** are a thin, high-visibility chain link fence. 
 
 To craft 12 wired fences, you need **5x iron**.
