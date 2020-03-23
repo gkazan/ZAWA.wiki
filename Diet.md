@@ -1,14 +1,14 @@
-**Diet** is the trait that dictates what foods an animal can eat. Most animals can generally be classified as carnivores, herbivores, omnivores, or specialists. However, there are several sub-types: for example, not every herbivore will eat every plant.
+**Diet** is the trait that dictates what foods an animal can eat. In version 2.0, diets got an upgrade and are now more specifically suited to each animal.
 
 The second page of the [Data Book](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books#data-book) will show all of the items an animal can eat. 
 
-As of version 2.0, ZAWA diets **no longer use forge ore dictionaries.** However, it does have specialized support for [Harvestcraft,](https://harvestcraftmod.fandom.com/wiki/HarvestCraft_Wiki) [Edible Bugs](https://www.curseforge.com/minecraft/mc-mods/edible-bugs) and [Aquaculture.](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
+As of version 2.0, ZAWA diets **no longer use forge ore dictionaries.** However, it does have specialized support for [Harvestcraft,](https://harvestcraftmod.fandom.com/wiki/HarvestCraft_Wiki) [Edible Bugs](https://www.curseforge.com/minecraft/mc-mods/edible-bugs), Zoocraft Discoveries and [Aquaculture.](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
 
 The diet types currently implemented are:
 * [Eucalyptus](https://github.com/0SoggyMustache0/ZAWA/wiki/Eucalyptus-diet)
-* Frugivore
-* Grazer
-* Herbivore
+* [Frugivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Frugivore-diet)
+* [Grazer](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
+* [Herbivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Herbivore-diet)
 * Insectivore
 * Kelp specialist
 * Large carnivore
