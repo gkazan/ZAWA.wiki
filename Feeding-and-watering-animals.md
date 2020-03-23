@@ -2,8 +2,6 @@ Giving your animals **food and clean water** is an important part of animal care
 
 This can be changed or turned off in the config files.
 
-![](https://i.imgur.com/vGUli1A.png)
-
 ### Food and hunger
 
 All ZAWA animals have different [diets](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet) and can eat from a different variety of food. The most reliable way to keep animals fed is to place a [Food Barrel](https://github.com/0SoggyMustache0/ZAWA/wiki/Food-Barrel) with something they can eat, and to keep it regularly stocked. 
