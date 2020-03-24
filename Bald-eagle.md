@@ -23,5 +23,4 @@ Bald eagles eat a [Piscivore diet.](https://github.com/0SoggyMustache0/ZAWA/wiki
 Because bald eagles can fly, their enclosures should be covered with glass or [grates.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bar-grates)
 
 ### Drops
-Bird Meat
-1 - 3 Feathers
+Bird Meat and 1 - 3 Feathers
