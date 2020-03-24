@@ -2,8 +2,6 @@
 
 The second page of the [Data Book](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books#data-book) will show all of the items an animal can eat. 
 
-As of version 2.0, ZAWA diets **no longer use forge ore dictionaries.** However, it does have specialized support for other mods: see our page on other mods here.
-
 The diet types currently implemented are:
 * [Eucalyptus](https://github.com/0SoggyMustache0/ZAWA/wiki/Eucalyptus-diet)
 * [Frugivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Frugivore-diet)
