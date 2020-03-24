@@ -11,7 +11,7 @@ Bald eagles are considered [activity level].
 Bald eagles have a [plushie counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Eagle-plush)
 
 ### Spawning
-Without additional mods installed, cassowaries will spawn in **forest, taiga, extreme hills, savanna, mesa and jungle** biomes, including hills and mutated variants. They will spawn in groups of 1-3.
+Without additional mods installed, bald eagles will spawn in **forest, taiga, extreme hills, savanna, mesa and jungle** biomes, including hills and mutated variants. They will spawn in groups of 1-3.
 
 With other biome mods installed, bald eagles, by default, spawn in similar jungle, forest and swamp biomes.
 
