@@ -17,6 +17,7 @@
 
 **Zoo blocks**
 * [Bar fences](https://github.com/0SoggyMustache0/ZAWA/wiki/Bars)
+* [Bench](https://github.com/0SoggyMustache0/ZAWA/wiki/Bench)
 * [Food barrel](https://github.com/0SoggyMustache0/ZAWA/wiki/Food-Barrel)
 * [Waste bin](https://github.com/0SoggyMustache0/ZAWA/wiki/Waste-bin)
 
