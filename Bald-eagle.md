@@ -6,7 +6,7 @@ _(exhibit by Sr_Andru)_
 ### Summary
 Bald eagles are tamed with [Raptor Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Raptor-kibble) and bred with Raptor Vials.
 
-Bald eagles are considered [activity level]. 
+Bald eagles are considered active. 
 
 Bald eagles have a [plushie counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Eagle-plush)
 
@@ -23,3 +23,5 @@ Bald eagles eat a [Piscivore diet.](https://github.com/0SoggyMustache0/ZAWA/wiki
 Because bald eagles can fly, their enclosures should be covered with glass or [grates.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bar-grates)
 
 ### Drops
+Bird Meat
+1 - 3 Feathers
