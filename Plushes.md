@@ -1,6 +1,6 @@
 **Plushes** are small, decorative blocks.
 
-Each plush is based off of an animal in the mod, and they are crafted with a string and 8 colored wool. In previous versions, they were crafted with 
+Each plush is based off of an animal in the mod, and they are crafted with a string and 8 colored wool. In previous versions, they were crafted with a bone instead of string.
 
 In version 2.0, you can craft plush versions of these animals:
 * [Eagle](https://github.com/0SoggyMustache0/ZAWA/wiki/Eagle-plush)
