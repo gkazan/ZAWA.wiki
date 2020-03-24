@@ -1,0 +1,23 @@
+![](https://i.imgur.com/SvmmpGL.png)
+_(exhibit by Sr_Andru)_
+
+**Bald Eagles** are large, predatory birds native to North America. In ZAWA, they spawn in forests, plains, and snowy biomes. Wild bald eagles will attack and kill brown rats and salmon, as well as vanilla rabbits and chickens. No mobs prey on bald eagles.
+
+### Summary
+Bald eagles are tamed with [Raptor Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Raptor-kibble) and bred with Raptor Vials.
+
+Bald eagles are considered [activity level]. 
+
+Bald eagles have a plushie counterpart.
+
+### Spawning
+Without additional mods installed, cassowaries will spawn in **forest, taiga, extreme hills, savanna, mesa and jungle** biomes, including hills and mutated variants. They will spawn in groups of 1-3.
+
+With other biome mods installed, bald eagles, by default, spawn in similar jungle, forest and swamp biomes.
+
+### Care
+Bald eagles can use the Brush, Ball, and Tire Swing [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
+
+Bald eagles eat a [Piscivore diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Piscivore-diet)
+
+### Drops
