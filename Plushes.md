@@ -1,19 +1,19 @@
 **Plushes** are small, decorative blocks.
 
-Each plush is based off of an animal in the mod, and they are crafted with a bone and 8 colored wool.
+Each plush is based off of an animal in the mod, and they are crafted with a string and 8 colored wool. In previous versions, they were crafted with 
 
-You can currently craft plush versions of:
-* Eagle
-* Elephant
-* Giraffe
-* Gorilla
-* Grizzly bear
-* Lion
-* Monkey
-* Moose
-* Octopus
-* Orca
-* Platypus
-* Red panda
-* Sea turtle
-* Tiger
+In version 2.0, you can craft plush versions of these animals:
+* [Eagle](https://github.com/0SoggyMustache0/ZAWA/wiki/Eagle-plush)
+* [Elephant](https://github.com/0SoggyMustache0/ZAWA/wiki/Elephant-plush)
+* [Giraffe](https://github.com/0SoggyMustache0/ZAWA/wiki/Giraffe-plush)
+* [Gorilla](https://github.com/0SoggyMustache0/ZAWA/wiki/Gorilla-plush)
+* [Grizzly bear](https://github.com/0SoggyMustache0/ZAWA/wiki/Grizzly-bear-plush)
+* [Lion](https://github.com/0SoggyMustache0/ZAWA/wiki/Lion-plush)
+* [Monkey](https://github.com/0SoggyMustache0/ZAWA/wiki/Monkey-plush)
+* [Moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose-plush)
+* [Octopus](https://github.com/0SoggyMustache0/ZAWA/wiki/Octopus-plush)
+* [Orca](https://github.com/0SoggyMustache0/ZAWA/wiki/Orca-plush)
+* [Platypus](https://github.com/0SoggyMustache0/ZAWA/wiki/Platypus-plush)
+* [Red panda](https://github.com/0SoggyMustache0/ZAWA/wiki/Red-panda-plush)
+* [Sea turtle](https://github.com/0SoggyMustache0/ZAWA/wiki/Sea-turtle-plush)
+* [Tiger](https://github.com/0SoggyMustache0/ZAWA/wiki/Tiger-plush)
