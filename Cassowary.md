@@ -14,7 +14,7 @@ Without additional mods installed, cassowaries will spawn in **jungle and swampl
 With other biome mods installed, cassowaries will, by default, spawn in similar jungle, forest and swamp biomes.
 
 ### Care
-Tamed cassowaries can use the Brush, Ball, Tire Swing and Enrichment Ball enrichments.
+Tamed cassowaries can use the Brush, Ball, Tire Swing and Enrichment Ball [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
 Cassowaries eat a [Frugivore-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Frugivore-diet)
 
