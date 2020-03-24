@@ -8,7 +8,7 @@ Bald eagles are tamed with [Raptor Kibble](https://github.com/0SoggyMustache0/ZA
 
 Bald eagles are considered [activity level]. 
 
-Bald eagles have a plushie counterpart.
+Bald eagles have a [plushie counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Eagle-plush)
 
 ### Spawning
 Without additional mods installed, cassowaries will spawn in **forest, taiga, extreme hills, savanna, mesa and jungle** biomes, including hills and mutated variants. They will spawn in groups of 1-3.
