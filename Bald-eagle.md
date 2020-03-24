@@ -20,4 +20,6 @@ Bald eagles can use the Brush, Ball, and Tire Swing [enrichments.](https://githu
 
 Bald eagles eat a [Piscivore diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Piscivore-diet)
 
+Because bald eagles can fly, their enclosures should be covered with glass or [grates.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bar-grates)
+
 ### Drops
