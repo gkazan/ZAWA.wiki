@@ -1,12 +1,14 @@
 ![](https://i.imgur.com/aFy7DXn.png)
 _(exhibit by Sr_Andru and SrNerd)_
 
-**Moose** are the world's largest species of cervid, or deer. 
+**Moose** are the world's largest species of cervid, or deer. Wild moose may be preyed on by grizzly bears. 
 
 ### Summary
 Moose are tamed with [Ungulate Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble) and bred with Ungulate Vials.
 
 Moose are considered [temperament.]
+
+Moose have a [plush counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose-plush)
 
 ### Spawning
 Without additional mods installed, moose will spawn in **taiga and forest** biomes, including hills and mutated variants. Moose will spawn in a group of at least 2 and at most 3.
