@@ -15,10 +15,10 @@ The enrichment ball is usable by:
 * Common chimpanzee
 * Black rhinoceros
 * Black spider monkey
-* Brazilian tapir
+* [Brazilian tapir](https://github.com/0SoggyMustache0/ZAWA/wiki/Brazilian-tapir)
 * Gaur
 * Grevy's zebra
-* Moose
+* [Moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose)
 * Nile hippopotamus
 * Okapi
 * Pygmy hippopotamus
