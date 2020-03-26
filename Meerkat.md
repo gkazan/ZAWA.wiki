@@ -9,9 +9,9 @@ Meerkats are tamed with [Frog Kibble](https://github.com/0SoggyMustache0/ZAWA/wi
 Meerkats are considered [activity]. 
 
 ### Spawning
-Without additional mods installed, meerkats will spawn in **savanna, mesa and desert** biomes, including hills and mutated variants. Cassowaries will spawn in a group of at least 3 and at most 5.
+Without additional mods installed, meerkats will spawn in **savanna, mesa and desert** biomes, including hills and mutated variants. They will spawn in a group of at least 3 and at most 5.
 
-With other biome mods installed, cassowaries will, by default, spawn in similar dry, grassy biomes.
+With other biome mods installed, meerkats will, by default, spawn in similar dry, grassy biomes.
 
 ### Care
 Tamed meerkats can use the Brush, Ball, Tire Swing and Scratching Post [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
