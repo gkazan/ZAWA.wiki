@@ -1,5 +1,5 @@
-![](https://i.imgur.com/trvPZck.png)
-_(exhibit by TheCaptain13)_
+![](https://i.imgur.com/0rNzVti.jpg)
+_(exhibit by Lysaell)_
 
 **Meerkats** are small members of the mongoose family. In ZAWA, they spawn in dry and grassy biomes. Wild meerkats will not attack players. No ZAWA mob currently preys on meerkats.
 
