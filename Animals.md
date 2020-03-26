@@ -12,5 +12,6 @@ This is a list of animals currently in the mod, not including those in addon mod
 
 ### Release 2.0 animals
 * [Bald eagle](https://github.com/0SoggyMustache0/ZAWA/wiki/Bald-eagle)
+* [Brazilian tapir)(https://github.com/0SoggyMustache0/ZAWA/wiki/Brazilian-tapir)
 * [Cassowary](https://github.com/0SoggyMustache0/ZAWA/wiki/Cassowary)
 * [Moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose)
