@@ -9,7 +9,7 @@ Brazilians are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustache0/
 Tapirs are considered calm. 
 
 ### Spawning
-Without additional mods installed, Brazilian tapirs will spawn in **jungle, savanna and swampland** biomes, including hills and mutated variants. Cassowaries will spawn in a group of at least 3 and at most 5.
+Without additional mods installed, Brazilian tapirs will spawn in **jungle, savanna and swampland** biomes, including hills and mutated variants. Tapirs will spawn in a group of at least 3 and at most 5.
 
 With other biome mods installed, tapirs will, by default, spawn in similar jungle and swamp biomes.
 
