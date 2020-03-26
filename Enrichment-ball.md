@@ -1,3 +1,6 @@
+![](https://i.imgur.com/hEdH0ld.png)
+_(exhibit by TheCaptain13)_
+
 The **Enrichment Ball** is an [enrichment](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment) block.
 
 To craft the enrichment ball, you will need **4x Stick and a Hay Bale.**
