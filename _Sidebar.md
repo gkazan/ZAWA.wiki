@@ -25,6 +25,4 @@
 
 **NPCs**
 
-**Animals**
-* [Bald eagle](https://github.com/0SoggyMustache0/ZAWA/wiki/Bald-eagle)
-* [Cassowary](https://github.com/0SoggyMustache0/ZAWA/wiki/Cassowary)
+**[Animals](https://github.com/0SoggyMustache0/ZAWA/wiki/Animals)**
