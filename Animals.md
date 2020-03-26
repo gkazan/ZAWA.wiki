@@ -2,16 +2,82 @@ The focus of the ZAWA mod is on **wild animals.** All ZAWA animals have a real-l
 
 Animals spawn wild, and certain animals may prey on or be attacked by others. To tame wild animals, you will need [Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Kibble) and, for more aggressive animals, a [Tranquilizer Gun](https://github.com/0SoggyMustache0/ZAWA/wiki/Tranquilizer-gun) and [ammo](https://github.com/0SoggyMustache0/ZAWA/wiki/Tranquilizer-gun).
 
-_(This page is currently unfinished. Fisk needs animal exhibits to use in the splash images, which you can submit on the discord: you will be credited! If you don't see an animal here, he probably needs a picture for it.)_
+_(This page is currently unfinished, and individual animal pages aren't all available. Fisk needs animal exhibits to use in the splash images, which you can submit on the discord: you will be credited! If an animal's page isn't linked, it probably needs an exhibit picture.)_
 
 This is a list of animals currently in the mod, not including those in addon mods.
 
 ### Release 1.0 animals
+* African lion
+* Albatross
+* Amur leopard
+* Andean condor
+* Asian elephant
+* Bengal tiger
+* Black rhinoceros
+* Black spider monkey
+* Blue fish
+* Bottlenose dolphin
+* Clownfish
+* Cockatoo
+* Common hippopotamus
+* Fiji banded iguana
+* Gaur
+* Green anaconda
+* Grevy's zebra
+* Hawksbill sea turtle
+* Indian gharial
+* Indian pangolin
+* Japanese giant salamander
+* Koala
 * [Macaw](https://github.com/0SoggyMustache0/ZAWA/wiki/Macaw)
 * [Meerkat](https://github.com/0SoggyMustache0/ZAWA/wiki/Meerkat)
+* Okapi
+* Orca
+* Pacific walrus
+* Polar bear
+* Pufferfish
+* Red kangaroo
+* Red panda
+* Reticulated giraffe
+* Sockeye salmon
+* Toucan
+* Tree frog
+* Western lowland gorilla
 
 ### Release 2.0 animals
+* African elephant
+* Amazon river dolphin
+* American bison
 * [Bald eagle](https://github.com/0SoggyMustache0/ZAWA/wiki/Bald-eagle)
+* Beaver
 * [Brazilian tapir](https://github.com/0SoggyMustache0/ZAWA/wiki/Brazilian-tapir)
+* Brown rat
 * [Cassowary](https://github.com/0SoggyMustache0/ZAWA/wiki/Cassowary)
+* Cichlid
+* Coatimundi
+* Coconut crab
+* Common chimpanzee
+* Frigatebird
+* Galapagos tortoise
+* Gila monster
+* Great horned owl
+* Great white shark
+* Grizzly bear
+* Harpy eagle
+* Humpback whale
+* Jaguar
+* Komodo dragon
+* Lion tamarin
+* Long-beaked echidna
+* Marine iguana
+* Marine tang
 * [Moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose)
+* Moray eel
+* Octopus
+* Platypus
+* Pygmy hippopotamus
+* Rattlesnake
+* Sumatran rhinoceros
+* Tasmanian devil
+* Three-toed sloth
+* Tiger shark
