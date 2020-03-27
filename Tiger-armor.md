@@ -1,4 +1,4 @@
-**Tiger armor** is an armor set. It is crafted with [tiger fur.]
+**Tiger armor** is an armor set. It is crafted with [tiger fur.](https://github.com/0SoggyMustache0/ZAWA/wiki/Tiger-fur)
 
 To craft the full set of armor, you will need 23 tiger fur.
 
