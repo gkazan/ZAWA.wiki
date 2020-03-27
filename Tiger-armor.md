@@ -2,7 +2,7 @@
 
 To craft the full set of armor, you will need 23 tiger fur.
 
-The **Tiger Hood* uses 5 tiger fur. It gives # armor points.
+The **Tiger Hood** uses 5 tiger fur. It gives # armor points.
 
 ![](https://i.imgur.com/nKOihRC.png)
 
