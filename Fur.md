@@ -1,0 +1,1 @@
+**Fur** is a [drop](https://github.com/0SoggyMustache0/ZAWA/wiki/Drops) from (animals).
