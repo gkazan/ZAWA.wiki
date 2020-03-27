@@ -1,0 +1,25 @@
+![](https://i.imgur.com/QHQRByI.png)
+_(exhibit by TheCaptain13)_
+
+**Red kangaroos** are the world's largest marsupial. In ZAWA, they spawn in desert, mesa and savanna biomes. Tasmanian devils may attack wild kangaroos. 
+
+### Summary
+Kangaroos are tamed with [Ungulate Kibble]https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble) and bred with Ungulate Vials.
+
+Kangaroos are considered [activity.] 
+
+### Spawning
+Without additional mods installed, kangaroos will spawn in **desert, mesa and savanna** biomes, including hills and mutated variants. Red kangaroos will spawn in a group of at least 4 and at most 5.
+
+With other biome mods installed, kangaroos will, by default, spawn in similar dry, grassy biomes.
+
+### Care
+Tamed red kangaroos can use the Salt Lick, Brush, Ball, Tire Swing and Enrichment Ball [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
+
+Red kangaroos eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
+
+### Variants
+Red kangaroos have six variants: three male, and three female. You can tell the difference visually, because males tend to be red or red-brown while females are grayer.
+
+### Drops
+Kangaroos can drop x when killed.
