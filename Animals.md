@@ -36,7 +36,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * Pacific walrus
 * Polar bear
 * Pufferfish
-* Red kangaroo
+* [Red kangaroo](https://github.com/0SoggyMustache0/ZAWA/wiki/Red-kangaroo)
 * Red panda
 * Reticulated giraffe
 * Sockeye salmon
