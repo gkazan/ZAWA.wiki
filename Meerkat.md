@@ -6,7 +6,7 @@ _(exhibit by Lysaell)_
 ### Summary
 Meerkats are tamed with [Frog Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Frog-kibble) and bred with Frog Vials.
 
-Meerkats are considered [activity]. 
+Meerkats are considered [hasty.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity)  
 
 ### Spawning
 Without additional mods installed, meerkats will spawn in **savanna, mesa and desert** biomes, including hills and mutated variants. They will spawn in a group of at least 3 and at most 5.
