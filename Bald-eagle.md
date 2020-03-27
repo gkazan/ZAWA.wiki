@@ -6,7 +6,7 @@ _(exhibit by Sr_Andru)_
 ### Summary
 Bald eagles are tamed with [Raptor Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Raptor-kibble) and bred with Raptor Vials.
 
-Bald eagles are considered active. 
+Bald eagles are considered [active.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
 Bald eagles have a [plushie counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Eagle-plush)
 
