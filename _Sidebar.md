@@ -29,3 +29,5 @@
 **NPCs**
 
 **[Animals](https://github.com/0SoggyMustache0/ZAWA/wiki/Animals)**
+
+**[Creating Add-ons](./AddonCreation/1GettingStarted.md)**
