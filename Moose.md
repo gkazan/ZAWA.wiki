@@ -6,7 +6,7 @@ _(exhibit by Sr_Andru and SrNerd)_
 ### Summary
 Moose are tamed with [Ungulate Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble) and bred with Ungulate Vials.
 
-Moose are considered [temperament.]
+Moose are considered [lazy.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
 Moose have a [plush counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose-plush)
 
