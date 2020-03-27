@@ -6,7 +6,7 @@ _(exhibit by TheCaptain13)_
 ### Summary
 Kangaroos are tamed with [Ungulate Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble) and bred with Ungulate Vials.
 
-Kangaroos are considered [activity.] 
+Kangaroos are considered to have a normal activity. 
 
 ### Spawning
 Without additional mods installed, kangaroos will spawn in **desert, mesa and savanna** biomes, including hills and mutated variants. Red kangaroos will spawn in a group of at least 4 and at most 5.
@@ -22,4 +22,4 @@ Red kangaroos eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/
 Red kangaroos have six variants: three male, and three female. You can tell the difference visually, because males tend to be red or red-brown while females are grayer.
 
 ### Drops
-Kangaroos can drop x when killed.
+Kangaroos can drop bush meat and 1-3 fur when killed.
