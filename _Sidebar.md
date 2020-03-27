@@ -1,6 +1,6 @@
 **[Home](https://github.com/0SoggyMustache0/ZAWA/wiki)**
 
-**Mechanics**
+**Getting Started**
 * Catching and taming animals
 * [Food and water](https://github.com/0SoggyMustache0/ZAWA/wiki/Feeding-and-watering-animals)
 * [Enrichment](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
