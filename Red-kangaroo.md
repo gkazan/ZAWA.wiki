@@ -4,7 +4,7 @@ _(exhibit by TheCaptain13)_
 **Red kangaroos** are the world's largest marsupial. In ZAWA, they spawn in desert, mesa and savanna biomes. Tasmanian devils may attack wild kangaroos. 
 
 ### Summary
-Kangaroos are tamed with [Ungulate Kibble]https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble) and bred with Ungulate Vials.
+Kangaroos are tamed with [Ungulate Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble) and bred with Ungulate Vials.
 
 Kangaroos are considered [activity.] 
 
