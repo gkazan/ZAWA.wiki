@@ -11,7 +11,7 @@ There are three types of enrichment items: **items,** **blocks** and **entities.
 ### Enrichment items
 
 **Enrichment tools**
-* Brush
+* [Brush](https://github.com/0SoggyMustache0/ZAWA/wiki/Brush)
 
 **Enrichment blocks**
 * [Bird perch](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-perch)
