@@ -6,7 +6,7 @@ The **Brazilian Tapir** is a large herbivorous mammal native to South America. I
 ### Summary
 Brazilians are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Pachyderm-kibble) and bred with Pachyderm Vials.
 
-Tapirs are considered calm. 
+Tapirs are considered [calm.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity)
 
 ### Spawning
 Without additional mods installed, Brazilian tapirs will spawn in **jungle, savanna and swampland** biomes, including hills and mutated variants. Tapirs will spawn in a group of at least 3 and at most 5.
