@@ -11,5 +11,7 @@
 * [Rat](https://github.com/0SoggyMustache0/ZAWA/wiki/Rat-(item))
 
 ### Hides
+* [Amur leopard fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Amur-leopard-fur)
+* [Tiger fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Tiger-fur)
 
 ### Other materials
