@@ -6,7 +6,7 @@ _(exhibit by TheCaptain13)_
 ### Summary
 Cassowaries are tamed with [Bird Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-kibble) and bred with Bird Vials.
 
-Cassowaries are considered calm. 
+Cassowaries are considered [calm.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
 ### Spawning
 Without additional mods installed, cassowaries will spawn in **jungle and swampland** biomes, including hills and mutated variants. Cassowaries will spawn in a group of at least 2 and at most 4.
