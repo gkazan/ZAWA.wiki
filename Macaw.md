@@ -3,7 +3,7 @@
 ### Summary
 Macaws are tamed with Bird Kibble and bred with Bird Vials.
 
-Macaws are considered [activity level]. 
+Macaws are considered to have a [normal activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
 ### Spawning
 Without additional mods installed, macaws will spawn in **desert, forest, savanna and jungle** biomes, including hills and mutated variants. Macaws will spawn in a group of at least 4 and at most 6.
