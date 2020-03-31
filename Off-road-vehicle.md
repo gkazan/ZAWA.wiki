@@ -7,5 +7,5 @@ To craft an off-road vehicle, you will need **2x Iron Block, 3x [Tire](https://g
 
 ![](https://i.imgur.com/V0uWVmr.png)
 
-Off-road vehicles are useful for travelling long distances of uneven terrain. Unlike the [animal transport vehicle,] however, they cannot be used to carry animals.
+Off-road vehicles are useful for travelling long distances of uneven terrain. Unlike the [Animal Transport Vehicle,](https://github.com/0SoggyMustache0/ZAWA/wiki/Animal-transport-vehicle) however, they cannot be used to carry animals.
 
