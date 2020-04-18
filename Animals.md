@@ -76,7 +76,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose)
 * Moray eel
 * Octopus
-* Platypus
+* [Platypus](https://github.com/0SoggyMustache0/ZAWA/wiki/Platypus)
 * Pygmy hippopotamus
 * Rattlesnake
 * Sumatran rhinoceros
