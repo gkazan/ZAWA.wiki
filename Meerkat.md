@@ -16,6 +16,9 @@ With other biome mods installed, meerkats will, by default, spawn in similar dry
 ### Care
 Tamed meerkats can use the Brush, Ball, Tire Swing and Scratching Post [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
+### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
+Meerkats have four color variants: a pale tan, a golden tan, a warm gray and a darker brown.
+
 Meerkats eat a [Insectivore-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Insectivore)
 
 ### Drops
