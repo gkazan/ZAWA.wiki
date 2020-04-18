@@ -4,6 +4,8 @@ Animals spawn wild, and certain animals may prey on or be attacked by others. To
 
 _(This page is currently unfinished, and individual animal pages aren't all available yet. Fisk needs animal exhibits to use in the splash images, which you can submit on the discord: you will be credited! If an animal's page isn't linked, it probably needs an exhibit picture.)_
 
+**You can view a second page that lists all animals by region here.**
+
 This is a list of animals currently in the mod, not including those in addon mods.
 
 ### Release 1.0 animals
