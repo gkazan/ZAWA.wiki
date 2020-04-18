@@ -18,5 +18,8 @@ Tamed cassowaries can use the Brush, Ball, Tire Swing and Enrichment Ball [enric
 
 Cassowaries eat a [Frugivore-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Frugivore-diet)
 
+### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
+Cassowaries have two texture variants: a lighter gray, and a darker black version.
+
 ### Drops
-Cassowaries can drop Bird Meat and 1-2 Feathers when killed.
+Cassowaries can drop [Bird Meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-meat) and 1-2 Feathers when killed.
