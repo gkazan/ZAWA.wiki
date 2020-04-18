@@ -1,4 +1,4 @@
-A **Variant** is the skin or texture used by an animal. There are two types of variant: color and species.
+A **Variant (misspelled varient in files)** is the skin or texture used by an animal. There are two types of variant: color and species.
 
 **Color variants** are for animals that are a single species, but have several different colors or markings. Color variants can also be sexually dimorphic, which means there are different texture for male and female animals. A good example of an animal with color variants is the [red kangaroo,](https://github.com/0SoggyMustache0/ZAWA/wiki/Red-kangaroo) which also has separate male and female textures.
 
