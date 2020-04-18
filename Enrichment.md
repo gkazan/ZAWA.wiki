@@ -21,7 +21,7 @@ There are three types of enrichment items: **items,** **blocks** and **entities.
 * [Tire swing](https://github.com/0SoggyMustache0/ZAWA/wiki/Tire-swing)
 
 **Enrichment entities**
-* Ball
+* [Ball](https://github.com/0SoggyMustache0/ZAWA/wiki/Ball)
 * Salt lick
 * Zebra pinata
 * Whale floater
