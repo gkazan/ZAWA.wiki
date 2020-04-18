@@ -18,8 +18,8 @@ Tamed red kangaroos can use the Salt Lick, Brush, Ball, Tire Swing and Enrichmen
 
 Red kangaroos eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
 
-### Variants
-Red kangaroos have six variants: three male, and three female. You can tell the difference visually, because males tend to be red or red-brown while females are grayer.
+### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
+Red kangaroos have six variants: three male, and three female. They are sexually dimorphic, and male kangaroos are red or red-brown, while females are gray.
 
 ### Drops
 Kangaroos can drop bush meat and 1-3 fur when killed.
