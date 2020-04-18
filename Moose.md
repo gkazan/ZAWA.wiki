@@ -20,4 +20,8 @@ Tamed moose can use the Salt Lick, Brush, Ball, Tire Swing, Scratching Post and 
 
 Moose eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
 
+### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
+
+Moose are sexually dimorphic and have different textures for each gender of animal. Moose also have a breed-only white variant, but because of a glitch in 2.0, this currently spawns naturally.
+
 ### Drops
