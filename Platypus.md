@@ -16,11 +16,11 @@ Without additional mods installed, platypuses will spawn in **forest, taiga, and
 With other biome mods installed, platypuses will, by default, spawn in similar forested biomes.
 
 ### Care
-Tamed red kangaroos can use the Salt Lick, Brush, Ball and Tire Swing [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
+Tamed platypuses can use the Salt Lick, Brush, Ball and Tire Swing [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
-Red kangaroos eat a [Shellfish-type diet.](hhttps://github.com/0SoggyMustache0/ZAWA/wiki/Shellfish-diet)
+Platypuses eat a [Shellfish-type diet.](hhttps://github.com/0SoggyMustache0/ZAWA/wiki/Shellfish-diet)
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-Red kangaroos have four variants, as well as an easter egg name variant.
+Platypuses have four variants, as well as an easter egg name variant.
 
 ### Drops
