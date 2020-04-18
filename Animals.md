@@ -13,7 +13,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * Albatross
 * Amur leopard
 * Andean condor
-* Asian elephant
+* [Asian elephant](https://github.com/0SoggyMustache0/ZAWA/wiki/Asian-elephant)
 * Bengal tiger
 * Black rhinoceros
 * Black spider monkey
