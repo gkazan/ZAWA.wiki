@@ -22,6 +22,6 @@ Moose eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Gra
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
 
-Moose are sexually dimorphic and have 5 variants per gender. Male moose have antlers, while females don't. There is a breed-only white variant for both genders of moose, but because of a glitch in version 2.0, it can spawn naturally.
+Moose are sexually dimorphic and have five variants per gender. Male moose have antlers, while females don't. There is a breed-only white variant for both genders of moose, but because of a glitch in version 2.0, it can spawn naturally.
 
 ### Drops
