@@ -1,4 +1,4 @@
-![](hthttps://i.imgur.com/reUsyMg.png)
+![](https://i.imgur.com/reUsyMg.png)
 _(exhibit by TheCaptain13)_
 
 **Platypuses** are small, semi-aquatic marsupials. 
