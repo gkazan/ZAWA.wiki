@@ -1,0 +1,1 @@
+This is a list of [animals](https://github.com/0SoggyMustache0/ZAWA/wiki/Animals) in the mod by where they live in real life. 
