@@ -1,6 +1,6 @@
 **Shellfish** is a specialist carnivore [diet](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet).
 
-![](https://i.imgur.com/j5WDJqx.png)
+![](https://i.imgur.com/JFy90ni.png)
 
 Shellfish specialist animals eat aquatic invertebrates. 
 
