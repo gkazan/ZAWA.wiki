@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/reUsyMg.png)
 _(exhibit by TheCaptain13)_
 
-**Platypuses** are small, semi-aquatic marsupials. 
+**Platypuses** are small, semi-aquatic marsupials. They are native to wet forests in Eastern Australia. Like [echidnas,]() they are monotromes, which means they lay eggs.
 
 ### Summary
 Platypuses are tamed with [Frog Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Frog-kibble) and bred with Frog Vials.
