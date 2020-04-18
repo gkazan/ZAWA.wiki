@@ -22,4 +22,4 @@ Red kangaroos eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/
 Red kangaroos have six variants: three male, and three female. They are sexually dimorphic, and male kangaroos are red or red-brown, while females are gray.
 
 ### Drops
-Kangaroos can drop bush meat and 1-3 fur when killed.
+Kangaroos can drop [Bush Meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Bush-meat) and 1-3 [Fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Fur) when killed.
