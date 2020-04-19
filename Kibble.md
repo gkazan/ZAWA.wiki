@@ -6,7 +6,7 @@ This Kibble won't tame any animals, because all animals eat different things. To
 
 From here, you can craft:
 * [Ape kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ape-kibble)
-* [Bear kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble)
+* [Bear kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bear-kibble)
 * [Big cat kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Big-cat-kibble)
 * [Bird kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-kibble)
 * [Canine kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Canine-kibble)
