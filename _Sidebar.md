@@ -14,6 +14,7 @@
 * [Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Kibble)
 * [Tranquilizer gun](https://github.com/0SoggyMustache0/ZAWA/wiki/Tranquilizer-gun)
 * [Rifle](https://github.com/0SoggyMustache0/ZAWA/wiki/Rifle)
+* [Seine net](https://github.com/0SoggyMustache0/ZAWA/wiki/Seine-net)
 
 
 **Zoo blocks**
