@@ -11,6 +11,7 @@ The diet types currently implemented are:
 * [Kelp specialist](https://github.com/0SoggyMustache0/ZAWA/wiki/Kelp-specialist-diet)
 * [Large carnivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Large-carnivore-diet)
 * [Leaf-eater](https://github.com/0SoggyMustache0/ZAWA/wiki/Leaf-eater-diet)
+* [Omnivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Omnivore-diet)
 * [Parrot](https://github.com/0SoggyMustache0/ZAWA/wiki/Parrot-diet)
 * [Piscivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Piscivore-diet)
 * [Scavenger](https://github.com/0SoggyMustache0/ZAWA/wiki/Scavenger-diet)
