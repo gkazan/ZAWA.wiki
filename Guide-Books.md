@@ -7,7 +7,7 @@ The **Data Book** is one of the most valuable tools in a ZAWA player's arsenal. 
 
 Page one of the Data Book will tell you an animal's owner, sex, [variant](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant), trait, kibble, and its hunger, thirst and enrichment. You can also give orders to an animal to stay in place, wander in its enclosure, or follow you.
 
-Page two will tell you what food items an animal can eat, and what enrichment it can use. This will include any modded items: having the Harvestcraft, Edible Bugs or Aquaculture mods installed will noticeably broaden animal diets.
+Page two will tell you [what food items an animal can eat](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet), and what [enrichment](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment) it can use. This will include any modded items: having the Harvestcraft, Edible Bugs or Aquaculture mods installed will noticeably broaden animal diets.
 
 Page three has IUCN status, scientific information, and a small summary of the animal in real life.
 
