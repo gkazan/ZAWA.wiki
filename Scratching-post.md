@@ -4,4 +4,4 @@ To craft the scratching post, you will need **6x Log and a String.** This can be
 
 ![](https://i.imgur.com/nWgO3Qh.png)
 
-The bird perch is usable by:
+The scratching post is usable by:
