@@ -5,13 +5,13 @@ The **Data Book** is one of the most valuable tools in a ZAWA player's arsenal. 
 
 ![](https://i.imgur.com/fTACa5R.png)
 
-Page one of the Data Book will tell you an animal's owner, sex, variant (and possibly species), trait, kibble, and its hunger, thirst and enrichment. You can also give orders to an animal to stay in place, wander in its enclosure, or follow you.
+Page one of the Data Book will tell you an animal's owner, sex, [variant](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant), trait, kibble, and its hunger, thirst and enrichment. You can also give orders to an animal to stay in place, wander in its enclosure, or follow you.
 
 Page two will tell you what food items an animal can eat, and what enrichment it can use. This will include any modded items: having the Harvestcraft, Edible Bugs or Aquaculture mods installed will noticeably broaden animal diets.
 
 Page three has IUCN status, scientific information, and a small summary of the animal in real life.
 
-To craft a Data Book, you need a **Plain Kibble and a Book.**
+To craft a Data Book, you need a **[Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Kibble) and a Book.**
 
 ![](https://i.imgur.com/X1aVQiC.png)
 
@@ -24,7 +24,7 @@ By default, players will be given an **Animal Care Guide** on joining a new worl
 ![](https://i.imgur.com/66YIT92.png)
 
 ### Exploration Guide
-The **Exploration Guide** will show players where to find certain animals and mobs. On the left menu, you can select a biome, and be shown all of the ZAWA animals and NPCs that spawn there. If you have add-on mods, like Natural Fauna or Lil' Critters, it will show those animals, too.
+The **Exploration Guide** will show players where to find certain animals and mobs. On the left menu, you can select a biome, and be shown all of the ZAWA animals and NPCs that spawn there. If you have add-on mods, like Natural Fauna or Lil' Critters, it will show those animals as well.
 
 ![](https://i.imgur.com/fJv6NW1.png)
 _Note: the Biomes O' Plenty Mod is installed in this screenshot. The Exploration Guide is compatible with some biome mods._
