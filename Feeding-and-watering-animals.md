@@ -4,7 +4,7 @@ This can be changed or turned off in the config files.
 
 ### Food and hunger
 
-All ZAWA animals have different [diets](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet) and can eat from a different variety of food. The most reliable way to keep animals fed is to place a [Food Barrel](https://github.com/0SoggyMustache0/ZAWA/wiki/Food-Barrel) with something they can eat, and to keep it regularly stocked. 
+All ZAWA animals have different [diets](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet) and can eat from a different variety of food. The most reliable way to keep animals fed is to place a [Food Barrel](https://github.com/0SoggyMustache0/ZAWA/wiki/Food-Barrel) with something they can eat, and to keep it regularly stocked. Animals can also be hand-fed, or food items can be dropped on the ground near them.
 
 Food an animal eats holds the same hunger or "shank" value as it would for a player. [Enrichment](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment0) factors into this, however, and a bored and unhappy animal will receive half of the food points it normally would from eating.
 
