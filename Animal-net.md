@@ -7,3 +7,5 @@ Note that for animals with a Protective or Aggressive nature, you will need to w
 Nets are crafted with **2x Stick and 3x String.**
 
 ![](https://i.imgur.com/flYEa4R.png)
+
+_(unlocalized: "animal_net")_
