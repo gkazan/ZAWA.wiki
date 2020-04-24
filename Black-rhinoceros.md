@@ -6,9 +6,9 @@ Black rhinos are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustache
 Black rhinos are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
 
 ### Spawning
-Without additional mods installed, Asian elephants will spawn in **desert and savanna** biomes, including hills and mutated variants. They also spawn in mutated plains biomes. Rhinos are solitary, and always spawn alone.
+Without additional mods installed, black rhinos will spawn in **desert, plains and savanna** biomes, including hills and mutated variants. Rhinos are solitary, and always spawn alone.
 
-With other biome mods installed, Asian elephants will, by default, spawn in similar grassland biomes.
+With other biome mods installed, black rhinos will, by default, spawn in similar grassland biomes.
 
 ### Care
 
@@ -17,6 +17,6 @@ Tamed black rhinos can use the Brush, Salt Lick, Ball, Tire Swing and Enrichment
 Black rhinos elephants eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-Asian elephants have four variants. They are not sexually dimorphic.
+Black rhinos have four variants. They are not sexually dimorphic.
 
 ### Drops
