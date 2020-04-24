@@ -22,7 +22,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Clownfish](https://github.com/0SoggyMustache0/ZAWA/wiki/Clownfish)
 * [Cockatoo](https://github.com/0SoggyMustache0/ZAWA/wiki/Cockatoo)
 * [Common hippopotamus](https://github.com/0SoggyMustache0/ZAWA/wiki/Common-hippopotamus)
-* Fiji banded iguana
+* [Fiji banded iguana(https://github.com/0SoggyMustache0/ZAWA/wiki/Fiji-banded-iguana)
 * Gaur
 * Green anaconda
 * Grevy's zebra
