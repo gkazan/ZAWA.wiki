@@ -1,4 +1,4 @@
-The **Black Rhinoceros** is one of two rhinoceros species in zawa, the other being the [Sumatran rhinoceros.] Untamed rhinos are [protective](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) and may attack players who get too close to them. 
+The **Black Rhinoceros** is one of two rhinoceros species in zawa, the other being the [Sumatran rhinoceros.]() Untamed rhinos are [protective](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) and may attack players who get too close to them. 
 
 ### Summary
 Black rhinos are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Pachyderm-kibble) and bred with Pachyderm Vials.
