@@ -2,4 +2,6 @@
 
 Blue fish spawn in ocean, swamp and river biomes in water, and in schools of 1-3.
 
+Blue fish are preyed on by wild Indian gharials, moray eels, great white sharks and tiger sharks.
+
 When killed, blue fish drop raw fish. 
