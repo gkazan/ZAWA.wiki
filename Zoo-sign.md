@@ -46,6 +46,11 @@ There are a total of 34 sign designs that can be placed. To choose a specific si
 * Vertical information sign (version 2)
 
 ### 3 x 2 Signs
+![](https://i.imgur.com/7mY2zON.png)
+* "Lion plaque" entrance sign
+* "Tiger pastel" entrance sign
+* "Elephant graffiti" entrance sign
+* "Bear pastel" entrance sign
 
 ### 4 x 2 Signs
 
