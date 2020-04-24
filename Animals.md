@@ -20,7 +20,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Blue fish](https://github.com/0SoggyMustache0/ZAWA/wiki/Blue-fish)
 * [Bottlenose dolphin](https://github.com/0SoggyMustache0/ZAWA/wiki/Bottlenose-dolphin)
 * [Clownfish](https://github.com/0SoggyMustache0/ZAWA/wiki/Clownfish)
-* Cockatoo
+* [Cockatoo](https://github.com/0SoggyMustache0/ZAWA/wiki/Cockatoo)
 * [Common hippopotamus](https://github.com/0SoggyMustache0/ZAWA/wiki/Common-hippopotamus)
 * Fiji banded iguana
 * Gaur
@@ -42,7 +42,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * Red panda
 * Reticulated giraffe
 * Sockeye salmon
-* Toucan
+* [Toucan](https://github.com/0SoggyMustache0/ZAWA/wiki/Toucan)
 * Tree frog
 * Western lowland gorilla
 
