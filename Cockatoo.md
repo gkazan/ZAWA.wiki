@@ -1,4 +1,4 @@
-**Cockatoos** are medium-sized parrots native to Australia and Oceania.. In the ZAWA mod, they spawn in arid biomes. 
+**Cockatoos** are medium-sized parrots native to Australia and Oceania.. In the ZAWA mod, they spawn in arid biomes. In version 2.1, they received a model update and several new species variants.
 
 ### Summary
 Cockatoos are tamed with [Bird Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-kibble) and bred with Bird Vials.
