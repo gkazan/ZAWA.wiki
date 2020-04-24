@@ -3,7 +3,7 @@ The **Bottlenose Dolphin** is a marine mammal. Wild bottlenose dolphins may be p
 ### Summary
 Bottlenose dolphins are tamed with [Cetacean Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Cetacean-kibble) and bred with Cetacean Vials.
 
-Bottlenose dolphins are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity)  
+Bottlenose dolphins are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
 
 ### Spawning
 Without additional mods installed, bottlenose dolphins will spawn in **ocean and reef** biomes. They will spawn in a group of at least 3 and at most 5.
