@@ -9,7 +9,7 @@ _(This page is currently unfinished, and individual animal pages aren't all avai
 This is a list of animals currently in the mod, not including those in addon mods.
 
 ### Release 1.0 animals
-* African lion
+* [African lion](https://github.com/0SoggyMustache0/ZAWA/wiki/African-lion)
 * Albatross
 * Amur leopard
 * Andean condor
