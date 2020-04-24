@@ -6,17 +6,17 @@ Gaur are tamed with [Ungulate Kibble](https://github.com/0SoggyMustache0/ZAWA/wi
 Gaur are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
 
 ### Spawning
-Without additional mods installed, black rhinos will spawn in **desert, plains and savanna** biomes, including hills and mutated variants. Rhinos are solitary, and always spawn alone.
+Without additional mods installed, gaur will spawn in most temperate biomes, including hills and mutated variants. Gaur spawn in herds of 2-5. 
 
-With other biome mods installed, black rhinos will, by default, spawn in similar grassland biomes.
+With other biome mods installed, black rhinos will, by default, spawn in similar biomes.
 
 ### Care
 
-Tamed black rhinos can use the Brush, Salt Lick, Ball, Tire Swing and Enrichment Ball [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
+Tamed gaur can use the Brush, Salt Lick, Ball, Tire Swing, Scratching Post and Enrichment Ball [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
-Black rhinos eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
+Gaur eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-Black rhinos have four variants. They are not sexually dimorphic.
+Black rhinos have three variants. They are not sexually dimorphic.
 
 ### Drops
