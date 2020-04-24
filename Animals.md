@@ -10,9 +10,9 @@ This is a list of animals currently in the mod, not including those in addon mod
 
 ### Release 1.0 animals
 * [African lion](https://github.com/0SoggyMustache0/ZAWA/wiki/African-lion)
-* Albatross
-* Amur leopard
-* Andean condor
+* [Albatross](https://github.com/0SoggyMustache0/ZAWA/wiki/Albatross)
+* [Amur leopard](https://github.com/0SoggyMustache0/ZAWA/wiki/Amur-leopard)
+* [Andean condor](https://github.com/0SoggyMustache0/ZAWA/wiki/Andean-condor)
 * [Asian elephant](https://github.com/0SoggyMustache0/ZAWA/wiki/Asian-elephant)
 * Bengal tiger
 * Black rhinoceros
