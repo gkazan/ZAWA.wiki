@@ -16,6 +16,6 @@ Tamed lions can use the Brush, Zebra Pinata, Ball, Tire Swing and Scratching Pos
 Lions eat a [Large carnivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Large-carnivore-diet) diet.
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-Lions have twelve total variants, six for each sex. Male lions have a large, thick mane that is usually darker than their body. There is also an easter egg variant available.
+Lions have twelve total variants, six for each sex. Male lions have a large, thick mane that is usually darker than their body. There is also an [easter egg](https://github.com/0SoggyMustache0/ZAWA/wiki/List-of-animal-easter-eggs) variant available.
 
 ### Drops
