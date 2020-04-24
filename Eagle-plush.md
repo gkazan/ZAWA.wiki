@@ -1,4 +1,4 @@
-The **Eagle Plush** is a decorative [plush](https://github.com/0SoggyMustache0/ZAWA/wiki/Plushes) block.
+The **Eagle Plush** is a decorative [plush](https://github.com/0SoggyMustache0/ZAWA/wiki/Plushes) block. It is based on the [bald eagle.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bald-eagle)
 
 Eagle plushes are crafted with **3x White Wool, 3x Yellow Wool, 2x Brown Wool and a String.**
 
