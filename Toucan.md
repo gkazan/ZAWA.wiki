@@ -3,7 +3,7 @@
 ### Summary
 Toucans are tamed with [Bird Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-kibble) and bred with Bird Vials.
 
-Toucans are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
+Toucans are considered [x.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
 ### Spawning
 Without additional mods installed, toucans will spawn in **desert, savanna, jungle and forest** biomes, including hills and mutated variants. Toucans will spawn in a group of at least 4 and at most 6.
