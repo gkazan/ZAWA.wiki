@@ -21,7 +21,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * Bottlenose dolphin
 * Clownfish
 * Cockatoo
-* Common hippopotamus
+* [Common hippopotamus](https://github.com/0SoggyMustache0/ZAWA/wiki/Common-hippopotamus)
 * Fiji banded iguana
 * Gaur
 * Green anaconda
