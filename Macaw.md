@@ -1,7 +1,7 @@
 **Macaws** are large, colorful parrots native to South America. In the ZAWA mod, they spawn in tropical forest and jungle biomes in small groups. Wild macaws may be attacked and killed by jaguars and coatimundi. Macaws will not attack players.
 
 ### Summary
-Macaws are tamed with Bird Kibble and bred with Bird Vials.
+Macaws are tamed with [Bird Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-kibble) and bred with Bird Vials.
 
 Macaws are considered to have a [normal activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
