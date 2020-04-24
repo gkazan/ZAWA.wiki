@@ -7,9 +7,14 @@ To craft a zoo sign, you will need **a Painting, an Ink Sac and a Kibble.**
 
 ![](https://i.imgur.com/sFeOQpA.png)
 
-There are a total of 34 sign designs that can be placed. To choose a specific sign, **shift-right click** a block while holding the item. 
+There are a total of 34 sign designs that can be placed. To choose a specific sign, **shift-right click** a block while holding the item. To pick another sign, break the entity and try again. Like vanilla paintings, the size of zoo sign that is placed depends on the blocks around it.
 
 ### 1 x 1 Signs
+![](https://i.imgur.com/KUXUlrT.png)
+* "No outside food" warning
+* "Hands off" or "No touching" warning
+* "No smoking" warning
+* Restroom sign
 
 ### 2 x 1 Signs
 
