@@ -21,6 +21,6 @@ Tamed platypuses can use the Salt Lick, Brush, Ball and Tire Swing [enrichments.
 Platypuses eat a [Shellfish-type diet.](hhttps://github.com/0SoggyMustache0/ZAWA/wiki/Shellfish-diet)
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-Platypuses have four variants, as well as an easter egg name variant.
+Platypuses have four variants, as well as an [easter egg](https://github.com/0SoggyMustache0/ZAWA/wiki/List-of-animal-easter-eggs) name variant.
 
 ### Drops
