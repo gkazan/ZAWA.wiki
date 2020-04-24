@@ -1,4 +1,4 @@
-![]()
+![](https://i.imgur.com/Bx1ShTn.png)
 _(exhibit by B3ugaz)_
 
 **Beavers** are large, semi-aquatic rodents native to much of North America and Europe. 
