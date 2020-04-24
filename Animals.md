@@ -14,9 +14,9 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Amur leopard](https://github.com/0SoggyMustache0/ZAWA/wiki/Amur-leopard)
 * [Andean condor](https://github.com/0SoggyMustache0/ZAWA/wiki/Andean-condor)
 * [Asian elephant](https://github.com/0SoggyMustache0/ZAWA/wiki/Asian-elephant)
-* Bengal tiger
-* Black rhinoceros
-* Black spider monkey
+* [Bengal tiger](https://github.com/0SoggyMustache0/ZAWA/wiki/Bengal-tiger)
+* [Black rhinoceros](https://github.com/0SoggyMustache0/ZAWA/wiki/Black-rhinoceros)
+* [Black spider monkey](https://github.com/0SoggyMustache0/ZAWA/wiki/Black-spider-monkey)
 * Blue fish
 * Bottlenose dolphin
 * Clownfish
