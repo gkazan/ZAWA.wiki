@@ -41,6 +41,9 @@ There are a total of 34 sign designs that can be placed. To choose a specific si
 * Pacific ocean map
 
 ### 1 x 2 Signs
+![](https://i.imgur.com/Bv8gEob.png)
+* Vertical information sign (version 1)
+* Vertical information sign (version 2)
 
 ### 3 x 2 Signs
 
