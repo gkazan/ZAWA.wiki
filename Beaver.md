@@ -16,7 +16,7 @@ With other biome mods installed, beavers will spawn in other wooded biomes, and 
 ### Care
 Tamed beavers can use the Brush, Ball and Tire Swing [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
-Common hippos eat a [Wppd-eater diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Wood-eater-diet) They are the only animal in the mod to use this diet type.
+Common hippos eat a [Wood-eater diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Wood-eater-diet) They are the only animal in the mod to use this diet type.
 
 Beavers have a special eating animation. If the player gives them a stick (by dropping it on the ground), they will hold it and eat it.
 
