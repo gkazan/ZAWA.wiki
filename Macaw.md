@@ -11,7 +11,7 @@ Without additional mods installed, macaws will spawn in **desert, forest, savann
 With other biome mods installed, macaws will, by default, spawn in similar wooded biomes.
 
 ### Care
-Tamed macaws can use the Brush, Ball, Tire Swing and Bird Perch enrichments. 
+Tamed macaws can use the Brush, Ball, Tire Swing and Bird Perch [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment) 
 
 Macaws eat a [Parrot-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Parrot-diet) diet.
 
