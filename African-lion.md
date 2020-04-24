@@ -5,6 +5,8 @@ African lions are tamed with [Big Cat Kibble](https://github.com/0SoggyMustache0
 
 Lions are considered to have a [x activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
+Lions have a [plush counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Lion-plush)
+
 ### Spawning
 Without additional mods installed, African lions will spawn in **desert and savanna** biomes, including hills and mutated variants. Lions will always spawn in a group of 2-4.
 
