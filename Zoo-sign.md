@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/coQNYQq.png)
 _(image by b3ugaz)_
 
-**Zoo signs** are decorative entities.
+**Zoo signs** are decorative entities. They can be used to add directions, warnings, or animal information to a zoo or animal enclosure.
 
 To craft a zoo sign, you will need **a Painting, an Ink Sac and a Kibble.** 
 
