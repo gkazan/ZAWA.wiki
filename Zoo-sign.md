@@ -17,6 +17,28 @@ There are a total of 34 sign designs that can be placed. To choose a specific si
 * Restroom sign
 
 ### 2 x 1 Signs
+![](https://i.imgur.com/sa6Lc2z.png)
+* Left arrow
+* Right arrow
+* Horizontal information sign (version 1)
+* Horizontal information sign (version 2)
+* Africa map
+* Amazon map
+* Antarctica map
+* Arctic map
+* Australia map
+* China map
+* Eurasia map
+* Europe map
+* Indian peninsula map
+* Japan map
+* North America map
+* South America map
+* Worldwide ocean map
+* Northern ocean map
+* Indian ocean map
+* Atlantic ocean map
+* Pacific ocean map
 
 ### 1 x 2 Signs
 
