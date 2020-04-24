@@ -51,7 +51,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * Amazon river dolphin
 * American bison
 * [Bald eagle](https://github.com/0SoggyMustache0/ZAWA/wiki/Bald-eagle)
-* Beaver
+* [Beaver](https://github.com/0SoggyMustache0/ZAWA/wiki/Beaver)
 * [Brazilian tapir](https://github.com/0SoggyMustache0/ZAWA/wiki/Brazilian-tapir)
 * Brown rat
 * [Cassowary](https://github.com/0SoggyMustache0/ZAWA/wiki/Cassowary)
