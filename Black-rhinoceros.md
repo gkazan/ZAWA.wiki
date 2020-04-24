@@ -14,7 +14,7 @@ With other biome mods installed, black rhinos will, by default, spawn in similar
 
 Tamed black rhinos can use the Brush, Salt Lick, Ball, Tire Swing and Enrichment Ball [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
-Black rhinos elephants eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
+Black rhinos eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
 Black rhinos have four variants. They are not sexually dimorphic.
