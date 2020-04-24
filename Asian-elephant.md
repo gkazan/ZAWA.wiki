@@ -1,12 +1,12 @@
 ![](https://i.imgur.com/rKblHjE.png)
 _(exhibit by Hjeshed)_
 
-**Asian Elephants** are one of two major elephant species, the other being the [African elephant.]() 
+**Asian Elephants** are one of two major elephant species, the other being the [African elephant.]() Untamed Asian elephants are [protective](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) and may attack players who get too close to them. They may be attacked by wild [Bengal tigers.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bengal-tiger)
 
 ### Summary
 Asian elephants are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Pachyderm-kibble) and bred with Pachyderm Vials.
 
-Asian elephants are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
+Asian elephants are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
 
 Asian elephants have a [plush counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Elephant-plush)
 
