@@ -1,4 +1,4 @@
-The **Amur Leopard** is a savanna-dwelling big cat. Wild leopards are [aggressive](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) towards players. They will also attack Grevy's zebras, reticulated giraffes, [common](https://github.com/0SoggyMustache0/ZAWA/wiki/Common-hippopotamus) and pygmy hippopotamuses, as well as most vanilla mobs (including NPCs.) Because they spawn in groups, and deal heavy damage, lions should be avoided by unprepared players.
+The **Amur Leopard** is a mountain-dwelling big cat. Wild leopards are [aggressive](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) towards players. They will also attack Grevy's zebras, reticulated giraffes, [common](https://github.com/0SoggyMustache0/ZAWA/wiki/Common-hippopotamus) and pygmy hippopotamuses, as well as most vanilla mobs (including NPCs.) Because they spawn in groups, and deal heavy damage, lions should be avoided by unprepared players.
 
 ### Summary
 African lions are tamed with [Big Cat Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Big-cat-kibble) and bred with Big Cat Vials.
