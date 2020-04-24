@@ -1,0 +1,1 @@
+**Aggression** is an animal mechanic in ZAWA.
