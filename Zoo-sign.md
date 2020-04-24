@@ -52,7 +52,11 @@ There are a total of 34 sign designs that can be placed. To choose a specific si
 * "Elephant graffiti" entrance sign
 * "Bear pastel" entrance sign
 
+_(note: the black glitching on the transparent signs is not intentional and will be fixed)_
+
 ### 4 x 2 Signs
+![](https://i.imgur.com/64v4ZNU.png)
+* "Monkey pastel" entrance sign
 
 All of the zoo signs are available here on Imgur to use with the Online Picture Frames mod, courteousy of the artist (fisk). These versions can be scaled as needed.
 
