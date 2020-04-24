@@ -1,4 +1,4 @@
-**Albatrosses** are some of the world's largest flying birds. 
+**Albatrosses** are some of the world's largest flying birds. They nest on islands around the world, and spend most of their time flying and searching for food. 
 
 ### Summary
 Albatrosses are tamed with [Bird Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-kibble), and can be bred with Bird Vials.
