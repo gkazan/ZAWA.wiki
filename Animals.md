@@ -17,7 +17,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Bengal tiger](https://github.com/0SoggyMustache0/ZAWA/wiki/Bengal-tiger)
 * [Black rhinoceros](https://github.com/0SoggyMustache0/ZAWA/wiki/Black-rhinoceros)
 * [Black spider monkey](https://github.com/0SoggyMustache0/ZAWA/wiki/Black-spider-monkey)
-* Blue fish
+* [Blue fish](https://github.com/0SoggyMustache0/ZAWA/wiki/Blue-fish)
 * Bottlenose dolphin
 * Clownfish
 * Cockatoo
