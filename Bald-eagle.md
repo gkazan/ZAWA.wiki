@@ -22,5 +22,8 @@ Bald eagles eat a [Piscivore diet.](https://github.com/0SoggyMustache0/ZAWA/wiki
 
 Because bald eagles can fly, their enclosures should be covered with glass or [grates.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bar-grates)
 
+### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
+Bald eagles have three adult variants. They are not sexually dimorphic.
+
 ### Drops
-Bird Meat and 1 - 3 Feathers
+Bald eagles can drop [Bird Meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-meat) and 1 - 3 Feathers when killed.
