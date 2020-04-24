@@ -1,4 +1,4 @@
-**Cockatoos** are large, colorful parrots native to South America. In the ZAWA mod, they spawn in tropical forest and jungle biomes in small groups. Wild macaws may be attacked and killed by jaguars and coatimundi. Macaws will not attack players.
+**Cockatoos** are medium-sized parrots native to Australia and Oceania.. In the ZAWA mod, they spawn in arid biomes. 
 
 ### Summary
 Cockatoos are tamed with [Bird Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-kibble) and bred with Bird Vials.
