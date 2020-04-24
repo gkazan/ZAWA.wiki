@@ -14,3 +14,7 @@ Naming a lion (of either sex) **Simba** will generate an Easter egg. There is al
 
 ![](https://i.imgur.com/7YnZf7i.png)
 
+### Platypus
+
+Naming a platypus **Perry** will give it blue fur and a hat. This is in reference to the cartoon Phineas and Ferb.
+
