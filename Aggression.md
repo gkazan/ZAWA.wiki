@@ -1,1 +1,1 @@
-**Aggression** is an animal mechanic in ZAWA.
+**Aggression** is an animal mechanic in ZAWA. Aggression defines a wild animal's behavior towards players. It is not immediately visible in the data book.
