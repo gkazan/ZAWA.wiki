@@ -6,7 +6,7 @@ _(exhibit by B3ugaz)_
 ### Summary
 Owls are tamed with [Raptor Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Raptor-kibble) and bred with Raptor Vials.
 
-Owls are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
+Owls are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
 
 ### Spawning
 Without additional mods installed, owls will spawn in **forested biomes, including jungles and taigas**, including hills and mutated variants. They will spawn in groups of 1-3.
