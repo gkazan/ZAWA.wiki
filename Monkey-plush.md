@@ -1,4 +1,4 @@
-The **Monkey Plush** is a decorative [plush](https://github.com/0SoggyMustache0/ZAWA/wiki/Plushes) block.
+The **Monkey Plush** is a decorative [plush](https://github.com/0SoggyMustache0/ZAWA/wiki/Plushes) block. It is based on the black spider monkey.
 
 Monkey plushes are crafted with **3x Light Gray Wool, 5x Brown Wool and a String.**
 
