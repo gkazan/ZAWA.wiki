@@ -1,4 +1,4 @@
-**Macaws** are large, colorful parrots native to South America. In the ZAWA mod, they spawn in tropical forest and jungle biomes in small groups. Wild macaws may be attacked and killed by jaguars and coatimundi. Macaws will not attack players.
+**Macaws** are large, colorful parrots native to South America. In the ZAWA mod, they spawn in tropical forest and jungle biomes in small groups. Wild macaws may be attacked and killed by jaguars and coatimundi. Macaws will not attack players. In update 2.1, macaws got a remodel and several more species variants.
 
 ### Summary
 Macaws are tamed with [Bird Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-kibble) and bred with Bird Vials.
@@ -18,6 +18,13 @@ Macaws eat a [Parrot-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Parrot-d
 Macaws can fly, so their enclosures should be covered in glass or [grates.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bars)
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-As of 2.0, macaws have six species variants. These are scarlet (variant 0), hyacinth (variant 1), blue and gold (variant 2), catalina (variant 3), spix (variant 4), red-shouldered (variant 5) and military (variant 6).
+As of version 2.1, macaws have ten species variants.
+* Variant 1 is the scarlet macaw. It is red-orange with no stripes on its face. It has yellow and blue wings, a blue rump and a dark blue tail.
+* Variant 2 is the green-winged macaw. It is deep red, with red stripes on its face. It has green and blue wings, a blue rump and a dark blue tail. It is much larger than other variants.
+* Variant 3 is the hyacinth macaw. It is dark purple with a yellow eye ring and jaw. Like the green-winged macaw, the hyacinth is larger than average.
+* Variant 4 is the Spix's macaw. It is pale blue with a lighter stomach and head. Spix's macaws are much smaller than average.
+* Variant 5 is the military macaw. It is green, with a white face and a bright red head. It has blue wings and a blue rump, and a blue and green tail.
+* Variant 6 is the blue and gold macaw. It is bright blue, with a yellow stomach and black throat. 
+* Variant 7 is the 
 
 ### Drops
