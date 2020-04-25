@@ -26,7 +26,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Gaur](https://github.com/0SoggyMustache0/ZAWA/wiki/Gaur)
 * [Green anaconda](https://github.com/0SoggyMustache0/ZAWA/wiki/Green-anaconda)
 * [Grevy's zebra](https://github.com/0SoggyMustache0/ZAWA/wiki/Grevy's-zebra)
-* Hawksbill sea turtle
+* [Hawksbill sea turtle](https://github.com/0SoggyMustache0/ZAWA/wiki/Hawksbill-sea-turtle)
 * Indian gharial
 * Indian pangolin
 * Japanese giant salamander
