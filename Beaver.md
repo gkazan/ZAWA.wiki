@@ -6,7 +6,7 @@ _(exhibit by B3ugaz)_
 ### Summary
 Beavers are tamed with [Ungulate Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble) and bred with Ungulate Vials.
 
-Beavers are considered to have a [x activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity)
+Beavers are considered to have a [normal activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity)
 
 ### Spawning
 Without additional mods installed, beavers will spawn in **forest, taiga and river** biomes, including hills and mutated variants. Hippos will spawn in a group of at least 2 and at most 4.
@@ -24,4 +24,4 @@ Beavers have a special eating animation. If the player gives them a stick (by dr
 Beavers have three adult variants. They are not sexually dimorphic.
 
 ### Drops
-
+When killed, beavers can drop [Thick Fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Thick-fur) and [Bush Meat.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bush-meat)
