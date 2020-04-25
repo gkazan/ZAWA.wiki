@@ -11,7 +11,7 @@ Without additional mods installed, tree frogs will spawn in **almost all warm or
 With other biome mods installed, frogs will, by default, spawn in similar temperate biomes.
 
 ### Care
-Tamed tree frogs can use the Salt Lick, Brush, Ball, Tire Swing and Enrichment Ball [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
+Tamed tree frogs can use the Brush, Ball and Tire Swing [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
 Tree frogs eat an [Insectivore diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Insectivore)
 
