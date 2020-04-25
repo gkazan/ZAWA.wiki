@@ -37,11 +37,11 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Orca](https://github.com/0SoggyMustache0/ZAWA/wiki/Orca)
 * [Pacific walrus](https://github.com/0SoggyMustache0/ZAWA/wiki/Pacific-walrus)
 * [Polar bear](https://github.com/0SoggyMustache0/ZAWA/wiki/Polar-bear)
-* Pufferfish
+* [Pufferfish](https://github.com/0SoggyMustache0/ZAWA/wiki/Pufferfish)
 * [Red kangaroo](https://github.com/0SoggyMustache0/ZAWA/wiki/Red-kangaroo)
-* Red panda
-* Reticulated giraffe
-* Sockeye salmon
+* [Red panda](https://github.com/0SoggyMustache0/ZAWA/wiki/Red-panda)
+* [Reticulated giraffe](https://github.com/0SoggyMustache0/ZAWA/wiki/Reticulated-giraffe)
+* [Sockeye salmon](https://github.com/0SoggyMustache0/ZAWA/wiki/Sockeye-salmon)
 * [Toucan](https://github.com/0SoggyMustache0/ZAWA/wiki/Toucan)
 * Tree frog
 * Western lowland gorilla
