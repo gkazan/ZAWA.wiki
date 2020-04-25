@@ -23,7 +23,11 @@ Naming a platypus **Perry** will give it blue fur and a hat. This is in referenc
 
 ### Red panda
 
-Naming a red panda **MasterShifu** will give it a Chinese-style cloak and a special fur color. This is a reference to the movie Kung Fu Panda.
+Naming a red panda **MasterShifu** will give it a Chinese-style cloak and a special fur color. This is a reference to the movie **Kung Fu Panda.**
+
+### Three-toed sloth
+
+Naming a sloth **Flash** will give it khaki pants and a green shirt. This is a reference to the movie **Zootopia.**
 
 ### Toucan
 
