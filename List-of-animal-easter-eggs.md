@@ -9,12 +9,13 @@ Easter eggs are not listed on pages in case players want to find them by trial a
 Naming any animal **Soggy** will keep its regular texture, but cause it to cycle through a rainbow of colors. This is a reference to SoggyMoustache, ZAWA's coder.
 
 ### African lion
+![](https://i.imgur.com/7YnZf7i.png)
 
 Naming a lion (of either sex) **Simba** will generate an Easter egg. There is also a baby texture. This is in reference to the Disney movie _The Lion King._
 
-![](https://i.imgur.com/7YnZf7i.png)
-
 ### Brown rat
+![](https://i.imgur.com/CkxrsUeg.png)
+
 Naming a rat **Remy** will give it blue fur and a chef's hat. This is a reference to the movie **Ratatouille.**
 
 ### Platypus
