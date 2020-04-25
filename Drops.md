@@ -13,6 +13,7 @@
 ### Hides
 * [Amur leopard fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Amur-leopard-fur)
 * [Fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Fur)
+* [Thick fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Thick-fur)
 * [Tiger fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Tiger-fur)
 
 ### Other materials
