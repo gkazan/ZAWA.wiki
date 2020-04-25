@@ -8,17 +8,18 @@ Giraffes are considered to have a [x activity level.](https://github.com/0SoggyM
 Giraffes have a [plush counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Giraffe-plush)
 
 ### Spawning
-Without additional mods installed, kangaroos will spawn in **desert, mesa and savanna** biomes, including hills and mutated variants. Red kangaroos will spawn in a group of at least 4 and at most 5.
+Without additional mods installed, giraffes will spawn in **jungle, plains, savanna and desert** biomes, including hills and mutated variants. They spawn in groups of 2-4.
 
-With other biome mods installed, kangaroos will, by default, spawn in similar dry, grassy biomes.
+With other biome mods installed, giraffes will, by default, spawn in similar dry, grassy biomes.
 
 ### Care
-Tamed red kangaroos can use the Salt Lick, Brush, Ball, Tire Swing and Enrichment Ball [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
+Tamed giraffes can use the Salt Lick, Brush, Ball, Tire Swing and Enrichment Ball [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
-Red kangaroos eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
+Giraffes eat a [Leaf-eater diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Leaf-eater-diet)
+
+A tamed giraffe can be given a saddle and ridden. 
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-Red kangaroos have six variants: three male, and three female. They are sexually dimorphic, and male kangaroos are red or red-brown, while females are gray.
+Giraffes have three variants. They are not sexually dimorphic.
 
 ### Drops
-Kangaroos can drop [Bush Meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Bush-meat) and 1-3 [Fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Fur) when killed.
