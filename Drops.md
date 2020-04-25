@@ -9,6 +9,7 @@
 * [Frog leg](https://github.com/0SoggyMustache0/ZAWA/wiki/Frog-leg)
 * [Large meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Large-meat)
 * [Rat](https://github.com/0SoggyMustache0/ZAWA/wiki/Rat-(item))
+* [Reptile meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Reptile-meat)
 
 ### Hides
 * [Amur leopard fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Amur-leopard-fur)
