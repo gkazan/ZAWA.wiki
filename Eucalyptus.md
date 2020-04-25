@@ -1,1 +1,3 @@
-**Eucalyptus** is a naturally generating plant. It can be farmed for [eucalyptus leaves]() and used as a food source for [Eucalyptus-specialist animals.](https://github.com/0SoggyMustache0/ZAWA/wiki/Eucalyptus-diet)
+**Eucalyptus** is a naturally generating [plant.]() It can be farmed and used as a food source for [Eucalyptus-specialist animals.](https://github.com/0SoggyMustache0/ZAWA/wiki/Eucalyptus-diet)
+
+Small eucalyptus bushes may generate in -biomes-, and can be broken, picked up and re-planted by the player. To generate more eucalyptus plants, right-click a bush with Bone Meal. 
