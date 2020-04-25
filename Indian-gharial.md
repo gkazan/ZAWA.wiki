@@ -18,4 +18,4 @@ Gharials eat a [Piscivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Pis
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
 
 ### Drops
-When killed, gharials may drop Leather and [Reptile Meat]()
+When killed, gharials may drop Leather and [Reptile Meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Reptile-meat).
