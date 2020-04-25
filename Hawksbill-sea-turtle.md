@@ -1,5 +1,7 @@
 The **Hawksbill Sea Turtle** is a semi-aquatic reptile. It lives in oceans around the world and nests on beaches.
 
+In version 2.1, the hawksbill turtle's model was updated.
+
 ### Summary
 Hawksbill turtles are tamed with [Tortoise Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Tortoise-kibble) and bred with Tortoise Vials.
 
