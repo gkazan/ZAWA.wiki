@@ -3,7 +3,7 @@ The **Koala** is a small, bear-like marsupial native to Australian eucalyptus fo
 ### Summary
 Koalas are tamed with [Monkey Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Monkey-kibble) and bred with Monkey Vials.
 
-Koalas are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity)
+Koalas are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
 
 ### Spawning
 Without additional mods installed, koalas will spawn in **forest, savanna, swamp and jungle biomes,** including hills and mutated variants. Koalas are solitary and spawn alone.
