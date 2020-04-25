@@ -30,10 +30,10 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Indian gharial](https://github.com/0SoggyMustache0/ZAWA/wiki/Indian-gharial)
 * [Indian pangolin](https://github.com/0SoggyMustache0/ZAWA/wiki/Indian-pangolin)
 * [Japanese giant salamander](https://github.com/0SoggyMustache0/ZAWA/wiki/Japanese-giant-salamander)
-* Koala
+* [Koala](https://github.com/0SoggyMustache0/ZAWA/wiki/Koala)
 * [Macaw](https://github.com/0SoggyMustache0/ZAWA/wiki/Macaw)
 * [Meerkat](https://github.com/0SoggyMustache0/ZAWA/wiki/Meerkat)
-* Okapi
+* [Okapi](https://github.com/0SoggyMustache0/ZAWA/wiki/Okapi)
 * Orca
 * Pacific walrus
 * Polar bear
