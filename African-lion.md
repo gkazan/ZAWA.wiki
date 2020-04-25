@@ -3,7 +3,7 @@ The **African lion** is a savanna-dwelling big cat. Unlike other cats, lions liv
 ### Summary
 African lions are tamed with [Big Cat Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Big-cat-kibble) and bred with Big Cat Vials.
 
-Lions have a [normal activity level](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
+Lions have a [normal activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
 Lions have a [plush counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Lion-plush)
 
