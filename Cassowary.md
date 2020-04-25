@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/trvPZck.png)
 _(exhibit by TheCaptain13)_
 
-**Cassowaries** are large rattite birds native to Australia. In ZAWA, they spawn in forest and jungle biomes. No mobs prey on wild cassowaries. Wild cassowaries are [aggression] towards players until tamed.
+**Cassowaries** are large rattite birds native to Australia. In ZAWA, they spawn in forest and jungle biomes. No mobs prey on wild cassowaries. As of 2.1, wild cassowaries may attack players.
 
 ### Summary
 Cassowaries are tamed with [Bird Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-kibble) and bred with Bird Vials.
@@ -22,4 +22,4 @@ Cassowaries eat a [Frugivore-type diet.](https://github.com/0SoggyMustache0/ZAWA
 Cassowaries have two texture variants: a lighter gray, and a darker black version.
 
 ### Drops
-Cassowaries can drop [Bird Meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-meat) and 1-2 Feathers when killed.
+Cassowaries can drop [Bird Meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-meat) and Feathers when killed.
