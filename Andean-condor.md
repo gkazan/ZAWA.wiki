@@ -1,4 +1,6 @@
-The **Andean Condor** is a large, scavenging bird. Wild condors will attack undead mobs. 
+The **Andean Condor** is a large, scavenging bird. They are native to the Andes mountains in South America. Wild condors will attack undead mobs. 
+
+In version 2.1, the Andean condor received a remodel.
 
 ### Summary
 Condors are tamed with [Raptor Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Raptor-kibble), and can be bred with Raptor Vials.
