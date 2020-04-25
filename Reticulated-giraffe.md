@@ -1,4 +1,4 @@
-The **Reticulated Giraffe** is the tallest living animal. It is a camelid native to the African grasslands. 
+The **Reticulated Giraffe** is the tallest living animal. It is a camelid native to the African grasslands. Wild giraffes may be preyed on by [African lions.](https://github.com/0SoggyMustache0/ZAWA/wiki/African-lion)
 
 ### Summary
 Giraffes are tamed with [Ungulate Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble) and bred with Ungulate Vials.
