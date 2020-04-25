@@ -1,3 +1,7 @@
+![](https://i.imgur.com/fviM7Sb.png)
+_(exhibit by fiskeorn)_
+
+
 **Macaws** are large, colorful parrots native to South America. In the ZAWA mod, they spawn in tropical forest and jungle biomes in small groups. Wild macaws may be attacked and killed by jaguars and coatimundi. Macaws will not attack players. In update 2.1, macaws got a remodel and several more species variants.
 
 ### Summary
