@@ -20,4 +20,6 @@ Gorillas eat a [Herbivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Her
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
 Western lowland gorillas have six total variants: three male, three female. Male gorillas are sometimes called "silverbacks" because they have a gray or white back and rump. Male gorillas are also slightly larger than females.
 
+Gorillas also have an [easter egg variant.](https://github.com/0SoggyMustache0/ZAWA/wiki/List-of-animal-easter-eggs)
+
 ### Drops
