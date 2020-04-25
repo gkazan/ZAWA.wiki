@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/SyItxC3.png)
 _(exhibit by TheMaskedZoroark)_
 
-The **Brazilian Tapir** is a large herbivorous mammal native to South America. In ZAWA, they spawn in jungle and swamp biomes. Wild tapirs may be attacked by jaguars and green anacondas. Wild tapirs are [aggression] towards players until tamed.
+The **Brazilian Tapir** is a large herbivorous mammal native to South America.  Wild tapirs may be attacked by jaguars and [green anacondas.](https://github.com/0SoggyMustache0/ZAWA/wiki/Green-anaconda)
 
 ### Summary
 Brazilians are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Pachyderm-kibble) and bred with Pachyderm Vials.
