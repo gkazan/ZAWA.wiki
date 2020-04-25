@@ -3,7 +3,7 @@ The **Black Rhinoceros** is one of two rhinoceros species in zawa, the other bei
 ### Summary
 Black rhinos are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Pachyderm-kibble) and bred with Pachyderm Vials.
 
-Black rhinos are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
+Black rhinos have a [normal activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
 
 ### Spawning
 Without additional mods installed, black rhinos will spawn in **desert, plains and savanna** biomes, including hills and mutated variants. Rhinos are solitary, and always spawn alone.
@@ -20,3 +20,4 @@ Black rhinos eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/w
 Black rhinos have four variants. They are not sexually dimorphic.
 
 ### Drops
+When killed, black rhinos can drop [Large Meat.](https://github.com/0SoggyMustache0/ZAWA/wiki/Large-meat)
