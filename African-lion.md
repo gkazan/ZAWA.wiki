@@ -3,7 +3,7 @@ The **African lion** is a savanna-dwelling big cat. Unlike other cats, lions liv
 ### Summary
 African lions are tamed with [Big Cat Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Big-cat-kibble) and bred with Big Cat Vials.
 
-Lions are considered to have a [x activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
+Lions have a [normal activity level](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
 Lions have a [plush counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Lion-plush)
 
@@ -21,3 +21,4 @@ Lions eat a [Large carnivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/
 Lions have twelve total variants, six for each sex. Male lions have a large, thick mane that is usually darker than their body. There is also an [easter egg](https://github.com/0SoggyMustache0/ZAWA/wiki/List-of-animal-easter-eggs) variant available.
 
 ### Drops
+When killed, lions can drop [Thick Fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Thick-fur) and [Carnivore Meat.](https://github.com/0SoggyMustache0/ZAWA/wiki/Carnivore-meat)
