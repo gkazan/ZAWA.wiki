@@ -43,8 +43,8 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Reticulated giraffe](https://github.com/0SoggyMustache0/ZAWA/wiki/Reticulated-giraffe)
 * [Sockeye salmon](https://github.com/0SoggyMustache0/ZAWA/wiki/Sockeye-salmon)
 * [Toucan](https://github.com/0SoggyMustache0/ZAWA/wiki/Toucan)
-* Tree frog
-* Western lowland gorilla
+* [Tree frog](https://github.com/0SoggyMustache0/ZAWA/wiki/Tree-frog)
+* [Western lowland gorilla](https://github.com/0SoggyMustache0/ZAWA/wiki/Western-lowland-gorilla)
 
 ### Release 2.0 animals
 * African elephant
