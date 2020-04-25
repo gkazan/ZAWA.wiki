@@ -34,7 +34,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Macaw](https://github.com/0SoggyMustache0/ZAWA/wiki/Macaw)
 * [Meerkat](https://github.com/0SoggyMustache0/ZAWA/wiki/Meerkat)
 * [Okapi](https://github.com/0SoggyMustache0/ZAWA/wiki/Okapi)
-* Orca
+* [Orca](https://github.com/0SoggyMustache0/ZAWA/wiki/Orca)
 * Pacific walrus
 * Polar bear
 * Pufferfish
