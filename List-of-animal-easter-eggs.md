@@ -18,3 +18,10 @@ Naming a lion (of either sex) **Simba** will generate an Easter egg. There is al
 
 Naming a platypus **Perry** will give it blue fur and a hat. This is in reference to the cartoon Phineas and Ferb.
 
+### Red panda
+
+Naming a red panda **MasterShifu** will give it a Chinese-style cloak and a special fur color. This is a reference to the movie Kung Fu Panda.
+
+### Toucan
+
+Naming a toucan **Keaka** will turn it into a lutino, or white, keel-billed toucan. This is a reference to Keaka, a supporter of the ZAWA mod, and is a color selected by him.
