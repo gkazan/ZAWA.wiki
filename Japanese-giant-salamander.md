@@ -3,7 +3,7 @@ The **Japanese giant salamander** is a large amphibian, and one of the largest i
 ### Summary
 Giant salamanders are tamed with [Crocodile Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Crocodile-kibble) and bred with Crocodile Vials.
 
-Giant salamanders are considered [x.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
+Giant salamanders are considered [x.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity)
 
 ### Spawning
 Without additional mods installed, giant salamanders will spawn in **forest, taiga, river and beach** biomes, including hills and mutated variants. They always spawn alone.
