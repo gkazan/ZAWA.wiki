@@ -53,7 +53,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Bald eagle](https://github.com/0SoggyMustache0/ZAWA/wiki/Bald-eagle)
 * [Beaver](https://github.com/0SoggyMustache0/ZAWA/wiki/Beaver)
 * [Brazilian tapir](https://github.com/0SoggyMustache0/ZAWA/wiki/Brazilian-tapir)
-* Brown rat
+* [Brown rat](https://github.com/0SoggyMustache0/ZAWA/wiki/Brown-rat)
 * [Cassowary](https://github.com/0SoggyMustache0/ZAWA/wiki/Cassowary)
 * Cichlid
 * Coatimundi
