@@ -19,3 +19,4 @@ Tamed Brazilian tapirs can use the Salt Lick, Brush, Ball, Tire Swing, Scratchin
 Tapirs eat a [Leaf-eater diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Leaf-eater-diet)
 
 ### Drops
+When killed, Brazilian tapirs may drop Leather and [Large Meat.](https://github.com/0SoggyMustache0/ZAWA/wiki/Large-meat)
