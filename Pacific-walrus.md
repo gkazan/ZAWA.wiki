@@ -1,3 +1,6 @@
+![](https://i.imgur.com/SQna5Tl.png)
+_(exhibit by Hjeshed)_
+
 The **Pacific Walrus** is one of the largest pinnipeds in the world. They are social animals that live in the far Northern parts of the Pacific ocean. Wild walruses are sometimes preyed on by great white sharks.
 
 ### Summary
