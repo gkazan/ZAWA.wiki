@@ -1,6 +1,6 @@
 The **Gaur** is one of the largest wild bovids in the world, and it is native to Southern and Southeastern Asia. Wild gaur are famously [aggressive](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) towards players, and many starting zookeepers have "fond" memories of being chased or killed by an angry gaur. Wild gaur may be killed by [Bengal tigers.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bengal-tiger)
 
-## Summary
+### Summary
 Gaur are tamed with [Ungulate Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble) and bred with Ungulate Vials.
 
 Gaur are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
