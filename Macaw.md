@@ -28,6 +28,6 @@ As of version 2.1, macaws have ten species variants.
 * Variant 7 is the chestnut-fronted macaw. It is green, with a tan beak and red spot on the front of its wings. Chestnut-fronted macaws are some of the smallest species.
 * Variant 8 is the blue-throated macaw. It is similar to the blue and gold, but is a darker green-blue and does not have a green head spot or black throat.
 * Variant 9 is the Catalina macaw. It is bright blue with an orange stomach, and a "gradient" green and blue body.
-* Variant 10 red-fronted macaw. It is olive green, with a red forehead and "cheeks," and an orange patch on the wings.
+* Variant 10 is the red-fronted macaw. It is olive green, with a red forehead and "cheeks," and an orange patch on the wings.
 
 ### Drops
