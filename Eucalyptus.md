@@ -1,0 +1,1 @@
+**Eucalyptus** is a naturally generating plant. It can be farmed for [eucalyptus leaves]() and used as a food source for [Eucalyptus-specialist animals.](https://github.com/0SoggyMustache0/ZAWA/wiki/Eucalyptus-diet)
