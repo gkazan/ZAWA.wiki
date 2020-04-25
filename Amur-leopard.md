@@ -8,7 +8,7 @@ Leopards are considered to have a [x activity level.](https://github.com/0SoggyM
 ### Spawning
 Without additional mods installed, Amur leopards will spawn in **jungle, forest, extreme hills and taiga** biomes, including hills and mutated variants. Leopards always spawn alone.
 
-With other biome mods installed, leopards will, by default, spawn in similar forested.
+With other biome mods installed, leopards will, by default, spawn in similar forested biomes.
 
 ### Care
 Tamed leopards can use the Brush, Zebra Pinata, Ball, Tire Swing and Scratching Post [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
