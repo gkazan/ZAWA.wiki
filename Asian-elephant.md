@@ -6,7 +6,7 @@ _(exhibit by Hjeshed)_
 ### Summary
 Asian elephants are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Pachyderm-kibble) and bred with Pachyderm Vials.
 
-Asian elephants are considered [x](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
+Asian elephants have a [normal activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
 
 Asian elephants have a [plush counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Elephant-plush)
 
