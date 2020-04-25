@@ -28,7 +28,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Grevy's zebra](https://github.com/0SoggyMustache0/ZAWA/wiki/Grevy's-zebra)
 * [Hawksbill sea turtle](https://github.com/0SoggyMustache0/ZAWA/wiki/Hawksbill-sea-turtle)
 * Indian gharial
-* Indian pangolin
+* [Indian pangolin](https://github.com/0SoggyMustache0/ZAWA/wiki/Indian-pangolin)
 * Japanese giant salamander
 * Koala
 * [Macaw](https://github.com/0SoggyMustache0/ZAWA/wiki/Macaw)
