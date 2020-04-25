@@ -36,5 +36,6 @@ Naming a sloth **Flash** will give it khaki pants and a green shirt. This is a r
 In versions 2.1 and after, naming a toucan **Keaka** will turn it into a lutino keel-billed toucan. This is a reference to Keaka, who is a ZAWA mod supporter.
 
 ### Western lowland gorilla
+![](https://i.imgur.com/XcmFdcW.png)
 
 Naming a gorilla **Winston** will give it armor and a cannon. This is a reference to the video game Overwatch.
