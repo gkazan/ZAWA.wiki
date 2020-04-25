@@ -9,7 +9,7 @@ Common hippos are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustach
 Hippos are considered to have a [x activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity)
 
 ### Spawning
-Without additional mods installed, kangaroos will spawn in **savanna, sawmpland and jungle** biomes, including hills and mutated variants. Hippos will spawn in a group of at least 4 and at most 6.
+Without additional mods installed, hippos will spawn in **savanna, sawmpland and jungle** biomes, including hills and mutated variants. Hippos will spawn in a group of at least 4 and at most 6.
 
 With other biome mods installed, hippos will, by default, spawn in similar forest and swamp biomes.
 
