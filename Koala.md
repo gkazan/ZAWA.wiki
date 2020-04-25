@@ -12,7 +12,7 @@ With other biome mods installed, koalas, by default, spawn in similar wooded bio
 
 ### Care
 
-Tamed koalas can use the Brush, Salt Lick, Ball, Tire Swing and Scratching Post [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
+Tamed koalas can use the Brush, Ball, Tire Swing and Scratching Post [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
 Koalas eat a [Eucalyptus specialist diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Eucalyptus-diet) They are the only animal in the mod to use this diet type, and can be difficult to care for because of their specific food needs. Players who want to keep koalas may want to farm [eucalyptus]() to keep their koalas fed. 
 
