@@ -49,14 +49,14 @@ This is a list of animals currently in the mod, not including those in addon mod
 ### Release 2.0 animals
 * [African elephant](https://github.com/0SoggyMustache0/ZAWA/wiki/African-elephant)
 * [Amazon river dolphin](https://github.com/0SoggyMustache0/ZAWA/wiki/Amazon-river-dolphin)
-* American bison
+* [American bison](https://github.com/0SoggyMustache0/ZAWA/wiki/American-bison)
 * [Bald eagle](https://github.com/0SoggyMustache0/ZAWA/wiki/Bald-eagle)
 * [Beaver](https://github.com/0SoggyMustache0/ZAWA/wiki/Beaver)
 * [Brazilian tapir](https://github.com/0SoggyMustache0/ZAWA/wiki/Brazilian-tapir)
 * [Brown rat](https://github.com/0SoggyMustache0/ZAWA/wiki/Brown-rat)
 * [Cassowary](https://github.com/0SoggyMustache0/ZAWA/wiki/Cassowary)
 * Cichlid
-* Coatimundi
+* [Coatimundi](https://github.com/0SoggyMustache0/ZAWA/wiki/Coatimundi)
 * Coconut crab
 * Common chimpanzee
 * Frigatebird
