@@ -4,6 +4,8 @@ To get an easter egg texture for an animal, use a Name Tag with the right name. 
 
 Easter eggs are not listed on pages in case players want to find them by trial and error, but they are all listed below.
 
+All screenshots on this page were taken by Lysaell.
+
 ### All animals
 ![](https://i.imgur.com/QgxIxEP.png)
 
