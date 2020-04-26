@@ -1,4 +1,4 @@
-**Bar Fences, Powder Fences, Steel Bars, Wire Fences and Electric Fences** are all decorative, craftable fence blocks. Though they mostly exist to spice up enclosures, some have more function.
+**Bar Fences, Powder Fences, Steel Bars, Wire Fences and Electric Fences** are all decorative, craftable fence blocks. Though they're mostly an alternative to vanilla iron bars, some have more functions.
 
 Excluding the powder fence and electric fences, like vanilla fences and cobblestone walls, their hitbox is 1 1/2 blocks tall, so players and animals cannot jump over them.
 
