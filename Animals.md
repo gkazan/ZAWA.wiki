@@ -63,8 +63,8 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Galapagos tortoise](https://github.com/0SoggyMustache0/ZAWA/wiki/Galapagos-tortoise)
 * [Gila monster](https://github.com/0SoggyMustache0/ZAWA/wiki/Gila-monster)
 * [Great horned owl](https://github.com/0SoggyMustache0/ZAWA/wiki/Great-horned-owl)
-* Great white shark
-* Grizzly bear
+* [Great white shark](https://github.com/0SoggyMustache0/ZAWA/wiki/Great-white-shark)
+* [Grizzly bear](https://github.com/0SoggyMustache0/ZAWA/wiki/Grizzly-bear)
 * Harpy eagle
 * Humpback whale
 * Jaguar
