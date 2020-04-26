@@ -1,4 +1,4 @@
-**Frigatebirds,** called **frigates** in-game, are mid-sized seabirds. Frigatebirds cannot walk, and have to fly everywhere they want to go.
+**Frigatebirds,** called **frigates** in-game, are mid-sized seabirds.
 
 ### Summary
 Frigatebirds are tamed with [Bird Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bird-kibble), and can be bred with Bird Vials.
