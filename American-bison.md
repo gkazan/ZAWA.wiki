@@ -3,7 +3,7 @@
 ### Summary
 Bison are tamed with [Ungulate Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble) and bred with Ungulate Vials.
 
-Bison have a [lazy activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
+Bison have a [lazy activity level](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
 
 ### Spawning
 Without additional mods installed, bison will spawn in **taiga, forest, jungle, plains and mesa** biomes, including hills and mutated variants. Bison spawn in herds of 3-5.
