@@ -7,6 +7,8 @@ Grizzly bears are tamed with [Bear Kibble](https://github.com/0SoggyMustache0/ZA
 
 Grizzlies are considered [inactive.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
+Grizzly bears also have a [plush counterpart.](https://github.com/0SoggyMustache0/ZAWA/wiki/Grizzly-bear-plush)
+
 ### Spawning
 Without additional mods installed, grizzly bears will spawn in almost all biomes. Grizzly bears can either spawn alone, or in a small group of 2-3.
 
