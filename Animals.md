@@ -47,8 +47,8 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Western lowland gorilla](https://github.com/0SoggyMustache0/ZAWA/wiki/Western-lowland-gorilla)
 
 ### Release 2.0 animals
-* African elephant
-* Amazon river dolphin
+* [African elephant](https://github.com/0SoggyMustache0/ZAWA/wiki/African-elephant)
+* [Amazon river dolphin](https://github.com/0SoggyMustache0/ZAWA/wiki/Amazon-river-dolphin)
 * American bison
 * [Bald eagle](https://github.com/0SoggyMustache0/ZAWA/wiki/Bald-eagle)
 * [Beaver](https://github.com/0SoggyMustache0/ZAWA/wiki/Beaver)
