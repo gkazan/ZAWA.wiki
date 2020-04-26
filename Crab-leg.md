@@ -1,0 +1,1 @@
+**Crab legs** are a dropped item. They are obtained from [coconut crabs.]()
