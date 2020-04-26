@@ -3,21 +3,21 @@
 Grizzly bears also prey on other mobs. Wild grizzlies will attack [moose,](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose) [bison,](https://github.com/0SoggyMustache0/ZAWA/wiki/American-bison) [brown rats](https://github.com/0SoggyMustache0/ZAWA/wiki/Brown-rat) and [salmon.](https://github.com/0SoggyMustache0/ZAWA/wiki/Sockeye-salmon) They will also attack all vanilla mobs, including villagers.
 
 ### Summary
-Polar bears are tamed with [Bear Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bear-kibble) and bred with Bear Vials.
+Grizzly bears are tamed with [Bear Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Bear-kibble) and bred with Bear Vials.
 
-Polar bears are considered to have a [x activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
+Grizzlies are considered [inactive.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
 ### Spawning
-Without additional mods installed, polar bears will spawn in **frozen river, frozen ocean and ice plains** biomes. Polar bears are solitary and always spawn alone.
+Without additional mods installed, grizzly bears will spawn in almost all biomes. Grizzly bears can either spawn alone, or in a small group of 2-3.
 
-With other biome mods installed, polar bears will, by default, spawn in other cold biomes.
+With other biome mods installed, grizzly will, by default, spawn in other pre-set biomes.
 
 ### Care
-Tamed polar bears can use the Brush, Zebra Pinata, Ball, Tire Swing and Scratching Post [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
+Tamed grizzly bears can use the Brush, Zebra Pinata, Ball, Tire Swing and Scratching Post [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
-Polar bears eat a [Large carnivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Large-carnivore-diet) diet.
+Grizzlies eat an [Omnivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Omnivore-diet) diet.
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-Polar bears have four variants. 
+Adult grizzly bears have four variants. They are not sexually dimorphic.
 
 ### Drops
