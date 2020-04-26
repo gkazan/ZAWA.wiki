@@ -19,3 +19,4 @@
 * [Tiger fur](https://github.com/0SoggyMustache0/ZAWA/wiki/Tiger-fur)
 
 ### Other materials
+* [Tortoise shell](https://github.com/0SoggyMustache0/ZAWA/wiki/Tortoise-shell)
