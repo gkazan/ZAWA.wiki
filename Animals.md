@@ -60,7 +60,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Coconut crab](https://github.com/0SoggyMustache0/ZAWA/wiki/Coconut-crab)
 * [Common chimpanzee](https://github.com/0SoggyMustache0/ZAWA/wiki/Common-chimpanzee)
 * [Frigatebird](https://github.com/0SoggyMustache0/ZAWA/wiki/Frigatebird)
-* Galapagos tortoise
+* [Galapagos tortoise](https://github.com/0SoggyMustache0/ZAWA/wiki/Galapagos-tortoise)
 * [Gila monster](https://github.com/0SoggyMustache0/ZAWA/wiki/Gila-monster)
 * [Great horned owl](https://github.com/0SoggyMustache0/ZAWA/wiki/Great-horned-owl)
 * Great white shark
