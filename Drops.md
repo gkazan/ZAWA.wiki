@@ -6,6 +6,7 @@
 * [Carnivore meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Carnivore-meat)
 * [Cetacean meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Cetacean-meat)
 * [Cichlid](https://github.com/0SoggyMustache0/ZAWA/wiki/Cichlid-(item))
+* [Crab leg](https://github.com/0SoggyMustache0/ZAWA/wiki/Crab-leg)
 * [Frog leg](https://github.com/0SoggyMustache0/ZAWA/wiki/Frog-leg)
 * [Large meat](https://github.com/0SoggyMustache0/ZAWA/wiki/Large-meat)
 * [Rat](https://github.com/0SoggyMustache0/ZAWA/wiki/Rat-(item))
