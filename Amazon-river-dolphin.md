@@ -14,6 +14,6 @@ Tamed dolphins can use the Brush, Whale Floater, Ball and Tire Swing [enrichment
 River dolphins eat a [Piscivore-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Piscivore-diet)
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-Bottlenose dolphins have four adult variants.
+Amazon river dolphins have four adult variants.
 
 ### Drops
