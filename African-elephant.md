@@ -3,7 +3,7 @@
 ### Summary
 African elephants are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Pachyderm-kibble) and bred with Pachyderm Vials.
 
-Asian elephants have a [normal activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
+Asian elephants have a [normal activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity)
 
 ### Spawning
 Without additional mods installed, African elephants will spawn in **desert, plains, jungle and savanna** biomes, including hills and mutated variants. They will spawn in a group of at least 3 and at most 5.
