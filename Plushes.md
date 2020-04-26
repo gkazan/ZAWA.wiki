@@ -1,3 +1,6 @@
+![](https://i.imgur.com/rz9QBCZ.png)
+_(build by snappy_man)_
+
 **Plushes** are small, decorative blocks.
 
 Each plush is based off of an animal in the mod, and they are crafted with a string and 8 colored wool. In previous versions, they were crafted with a bone instead of string.
