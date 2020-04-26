@@ -5,6 +5,7 @@ To get an easter egg texture for an animal, use a Name Tag with the right name. 
 Easter eggs are not listed on pages in case players want to find them by trial and error, but they are all listed below.
 
 ### All animals
+![](https://i.imgur.com/QgxIxEP.png)
 
 Naming any animal **Soggy** will keep its regular texture, but cause it to cycle through a rainbow of colors. This is a reference to SoggyMoustache, ZAWA's coder.
 
