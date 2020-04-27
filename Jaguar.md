@@ -16,6 +16,6 @@ Tamed jaguars can use the Brush, Zebra Pinata, Ball, Tire Swing and Scratching P
 Jaguars tigers eat a [Large carnivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Large-carnivore-diet) diet.
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-Jaguars have six variants, including two breed-only "black panther" coats. 
+Jaguars have six variants, including two "black panther" variants. Unlike [leopards,](https://github.com/0SoggyMustache0/ZAWA/wiki/Amur-leopard) black jaguars can occasionally spawn naturally.
 
 ### Drops
