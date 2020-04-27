@@ -1,6 +1,6 @@
 **Aggression** is an animal mechanic in ZAWA. Aggression defines a wild animal's behavior towards players. It is not immediately visible in the data book.
 
-As of version 2.1, there will be five aggression levels.
+As of version 2.1, there are five aggression levels.
 
 **Skittish** animals will flee from the player if they get too close to them. They will not attack the player if hit.
 
