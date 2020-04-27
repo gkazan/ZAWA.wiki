@@ -9,4 +9,6 @@ To craft 3 fence doors, you need to use **6x fence.**
 
 ![](https://i.imgur.com/Vdq34mP.png)
 
+![](https://i.imgur.com/vAORjg9.png)
+
 Trapdoors are not currently available in version 2.0.0.
