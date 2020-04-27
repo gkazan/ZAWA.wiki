@@ -1,4 +1,4 @@
-The **Indian Pangolin** is a small, insectivore animal. It is famous for its large, plated scales. 
+The **Indian Pangolin** is a small, insectivorous animal. It is famous for its large, plated scales. 
 
 ### Summary
 Indian pangolins are tamed with [Frog Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Frog-kibble) and bred with Frog Vials.
