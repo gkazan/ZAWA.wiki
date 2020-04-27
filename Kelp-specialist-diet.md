@@ -6,4 +6,4 @@ Kelp specialists can only eat seaweed and seagrass.
 
 Without additional mods, kelp specialists will only be able to eat Kelp. 
 
-Currently, the only animal to use this diet type is the marine iguana.
+Currently, the only animal to use this diet type is the [marine iguana.](https://github.com/0SoggyMustache0/ZAWA/wiki/Marine-iguana)
