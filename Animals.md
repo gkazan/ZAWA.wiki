@@ -66,9 +66,9 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Great white shark](https://github.com/0SoggyMustache0/ZAWA/wiki/Great-white-shark)
 * [Grizzly bear](https://github.com/0SoggyMustache0/ZAWA/wiki/Grizzly-bear)
 * [Harpy eagle](https://github.com/0SoggyMustache0/ZAWA/wiki/Harpy-eagle)
-* Humpback whale
-* Jaguar
-* Komodo dragon
+* [Humpback whale](https://github.com/0SoggyMustache0/ZAWA/wiki/Humpback-whale)
+* [Jaguar](https://github.com/0SoggyMustache0/ZAWA/wiki/Jaguar)
+* [Komodo dragon](https://github.com/0SoggyMustache0/ZAWA/wiki/Komodo-dragon)
 * Lion tamarin
 * Long-beaked echidna
 * Marine iguana
