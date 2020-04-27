@@ -22,15 +22,15 @@ Cockatoos can fly, so their enclosures should be covered in glass or [grates.](h
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
 As of version 2.1, cockatoos have 10 species variants, some of which are sexually dimorphic. 
 
-* Variant 1 is the sulfur-crested cockatoo. They are white with a yellow crest and wings.
-* Variant 2 is the palm cockatoo. They are dark blue with a pink face.
-* Variant 3 is the Moluccan cockatoo. They are white with a salmon pink crest.
-* Variant 4 is the Major Mitchell's cockatoo. They are pink with white wings and a white and red crest.
-* Variant 5 is the red-tailed black cockatoo. They are sexually dimorphic: the male is all black, and the female is black with gold spots. Both have bright red tails, but the female's is more orange.
-* Variant 6 is the yellow-tailed black cockatoo. They are sexually dimorphic: the male is mostly black with a red eye ring, and the female has lighter spots on the chest and wings, as well as having a dark eye ring. Both have bright yellow cheeks and a yellow tail.
-* Variant 7 is the umbrella cockatoo. They are all white.
-* Variant 8 is the Carnaby's black cockatoo. They are sexually dimorphic: the male is mostly black, and the female has lighter spots on the chest and tail. Both have pale yellow cheeks and a pale yellow tail.
-* Variant 9 is the galah. They are pink with gray wings and a cream-colored crest.
-* Variant 10 is the gang-cang cockatoo. They are sexually dimorphic: the male is gray with a bright red head, while the female is pink-gray. 
+* Variant 0 is the sulfur-crested cockatoo. They are white with a yellow crest and wings.
+* Variant 1 is the palm cockatoo. They are dark blue with a pink face.
+* Variant 2 is the Moluccan cockatoo. They are white with a salmon pink crest.
+* Variant 3 is the Major Mitchell's cockatoo. They are pink with white wings and a white and red crest.
+* Variant 4 is the umbrella cockatoo. They are all white.
+* Variant 5 is the galah. They are pink with gray wings and a cream-colored crest.
+* Variant 6 is the red-tailed black cockatoo. They are sexually dimorphic: the male is all black, and the female is black with gold spots. Both have bright red tails, but the female's is more orange.
+* Variant 7 is the yellow-tailed black cockatoo. They are sexually dimorphic: the male is mostly black with a red eye ring, and the female has lighter spots on the chest and wings, as well as having a dark eye ring. Both have bright yellow cheeks and a yellow tail.
+* Variant 8 is the Carnaby's black cockatoo, or white-cheeked cockatoo. They are sexually dimorphic: the male is mostly black, and the female has lighter spots on the chest and tail. Both have pale yellow cheeks and a pale yellow tail.
+* Variant 9 is the gang-cang cockatoo. They are sexually dimorphic: the male is gray with a bright red head, while the female is pink-gray. 
 
 ### Drops
