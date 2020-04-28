@@ -80,6 +80,6 @@ This is a list of animals currently in the mod, not including those in addons.
 * [Pygmy hippopotamus](https://github.com/0SoggyMustache0/ZAWA/wiki/Pygmy-hippopotamus)
 * [Rattlesnake](https://github.com/0SoggyMustache0/ZAWA/wiki/Rattlesnake)
 * [Sumatran rhinoceros](https://github.com/0SoggyMustache0/ZAWA/wiki/Sumatran-rhinoceros)
-* Tasmanian devil
-* Three-toed sloth
-* Tiger shark
+* [Tasmanian devil](https://github.com/0SoggyMustache0/ZAWA/wiki/Tasmanian-devil)
+* [Three-toed sloth](https://github.com/0SoggyMustache0/ZAWA/wiki/Three-toed-sloth)
+* [Tiger shark](https://github.com/0SoggyMustache0/ZAWA/wiki/Tiger-shark)
