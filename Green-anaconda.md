@@ -12,7 +12,7 @@ With other biome mods installed, anacondas will, by default, spawn in similar bi
 
 ### Care
 
-Tamed anacondas can use the Brush, Salt Lick, Ball, Tire Swing and Enrichment Ball [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
+Tamed anacondas can use the Brush, Ball, Tire Swing and Heat Lamp [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
 Anacondas eat a [Large carnivore-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Large-carnivore-diet)
 
