@@ -7,6 +7,7 @@ Crocodile kibble is crafted with **Raw Chicken, Raw Salmon, Raw Bird Meat, Raw F
 Crocodile kibble can also be crafted into a **Crocodile Vial** with a bottle of water.
 
 Crocodile kibble can be used to tame:
-* Indian gharial
-* Japanese giant salamander
-* Komodo dragon
+* [Indian gharial](https://github.com/0SoggyMustache0/ZAWA/wiki/Indian-gharial)
+* [Japanese giant salamander](https://github.com/0SoggyMustache0/ZAWA/wiki/Japanese-giant-salamander)
+* [Komodo dragon](https://github.com/0SoggyMustache0/ZAWA/wiki/Komodo-dragon)
+* [Marine iguana](https://github.com/0SoggyMustache0/ZAWA/wiki/Marine-iguana)
