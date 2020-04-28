@@ -6,7 +6,7 @@ _(This page is currently unfinished, and individual animal pages aren't all avai
 
 **You can view a second page that lists all animals by region here.**
 
-This is a list of animals currently in the mod, not including those in addon mods.
+This is a list of animals currently in the mod, not including those in addons.
 
 ### Release 1.0 animals
 * [African lion](https://github.com/0SoggyMustache0/ZAWA/wiki/African-lion)
@@ -74,7 +74,7 @@ This is a list of animals currently in the mod, not including those in addon mod
 * [Marine iguana](https://github.com/0SoggyMustache0/ZAWA/wiki/Marine-iguana)
 * [Marine tang](https://github.com/0SoggyMustache0/ZAWA/wiki/Marine-tang)
 * [Moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose)
-* Moray eel
+* [Moray eel](https://github.com/0SoggyMustache0/ZAWA/wiki/Moray-eel)
 * Octopus
 * [Platypus](https://github.com/0SoggyMustache0/ZAWA/wiki/Platypus)
 * Pygmy hippopotamus
