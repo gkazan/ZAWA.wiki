@@ -1,3 +1,6 @@
+![](https://i.imgur.com/ry0bo2e.png)
+_(exhibit by Unknown)_
+
 The **Sumatran rhinoceros** is one of two rhino species in ZAWA. Sumatran rhinos are smaller than [black rhinos](https://github.com/0SoggyMustache0/ZAWA/wiki/Black-rhinoceros), and live in wooded jungles in Southeast Asia. They generally ignore players until [provoked](https://github.com/0SoggyMustache0/ZAWA/wiki/Black-rhinoceros), but will charge at an attacker. Wild [Bengal tigers](https://github.com/0SoggyMustache0/ZAWA/wiki/Bengal-tiger) will attack Sumatran rhinos.
 
 ### Summary
