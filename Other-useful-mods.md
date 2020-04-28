@@ -7,15 +7,14 @@ For ZAWA addons, see [this page.]()
 ## Biome and plant mods
 
 ## Building mods
-![](https://i.imgur.com/9Rvl548.png)
 If you see buildings or exhibits with ropes or lettered signs, chances are they're from the **Fairy Lights Mod.** 
 
 Fairy lights adds lots of festive, themed hanging lights that are great for spicing up outdoor areas and gift shops. Their "letter bunting" blocks are great for signs, and blank letter buntings work well as decorative ropes.
 
 You can read more about the Fairy Lights mod and download it [here.](https://www.curseforge.com/minecraft/mc-mods/fairy-lights)
 
+![](https://i.imgur.com/9Rvl548.png)
 _(image by VakyPanda)_
-
 **Chisel** is a simple idea with a huge impact. Chisel adds hundreds of new variations for vanilla blocks to spice up your buildings, and it's easy (and balanced) in a survival world, too. If you're getting a little bored of vanilla planks, stone bricks and glass, or just want something a little more modern for your zoo, Chisel is a great mod to try out.
 
 You can get Chisel [here.](https://www.curseforge.com/minecraft/mc-mods/chisel) You'll also need [ConnectedTexturesMod](https://www.curseforge.com/minecraft/mc-mods/ctm) for it to work properly. 
