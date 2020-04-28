@@ -7,5 +7,5 @@ Canine kibble is crafted with **Raw Chicken, Raw Fish, Raw Rabbit, Bread and Kib
 Canine kibble can also be crafted into a **Canine Vial** with a bottle of water.
 
 Canine kibble can be used to tame:
-* Brown rat
-* Tasmanian devil
+* [Brown rat](https://github.com/0SoggyMustache0/ZAWA/wiki/Brown-rat)
+* [Tasmanian devil](https://github.com/0SoggyMustache0/ZAWA/wiki/Tasmanian-devil)
