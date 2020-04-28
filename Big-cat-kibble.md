@@ -7,7 +7,7 @@ Big cat kibble is crafted with **Raw Chicken, Raw Beef, Raw Pork, Raw Fish and K
 Big cat kibble can also be crafted into a **Big Cat Vial** with a bottle of water.
 
 Big cat kibble can be used to tame:
-* African lion
-* Amur leopard
-* Bengal tiger
-* Jaguar
+* [African lion](https://github.com/0SoggyMustache0/ZAWA/wiki/African-lion)
+* [Amur leopard](https://github.com/0SoggyMustache0/ZAWA/wiki/Amur-leopard)
+* [Bengal tiger](https://github.com/0SoggyMustache0/ZAWA/wiki/Bengal-tiger)
+* [Jaguar](https://github.com/0SoggyMustache0/ZAWA/wiki/Jaguar)
