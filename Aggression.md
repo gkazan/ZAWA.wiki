@@ -8,6 +8,6 @@ As of version 2.1, there are five aggression levels.
 
 **Provoked** animals will not flee from the player, but they will attack the player if hit first.
 
-**Protective** animals will attack players that get too close to them. By sprinting, players can escape most protective animals, and be left alone. They need to be [tranquilized](https://github.com/0SoggyMustache0/ZAWA/wiki/Tranquilizer-gun) to be captured.
+**Protective** animals will attack players that get too close to them. By sprinting, players can escape most protective animals and will no longer be targetted. They need to be [tranquilized](https://github.com/0SoggyMustache0/ZAWA/wiki/Tranquilizer-gun) to be captured.
 
 **Aggressive** animals will seek out and actively attack the player. Most of these animals are large predators or reactive herd animals, and can be extremely dangerous to unprepared players. They need to be [tranquilized](https://github.com/0SoggyMustache0/ZAWA/wiki/Tranquilizer-gun) to be captured.
