@@ -75,10 +75,10 @@ This is a list of animals currently in the mod, not including those in addons.
 * [Marine tang](https://github.com/0SoggyMustache0/ZAWA/wiki/Marine-tang)
 * [Moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose)
 * [Moray eel](https://github.com/0SoggyMustache0/ZAWA/wiki/Moray-eel)
-* Octopus
+* [Octopus](https://github.com/0SoggyMustache0/ZAWA/wiki/Octopus)
 * [Platypus](https://github.com/0SoggyMustache0/ZAWA/wiki/Platypus)
-* Pygmy hippopotamus
-* Rattlesnake
+* [Pygmy hippopotamus](https://github.com/0SoggyMustache0/ZAWA/wiki/Pygmy-hippopotamus)
+* [Rattlesnake](https://github.com/0SoggyMustache0/ZAWA/wiki/Rattlesnake)
 * Sumatran rhinoceros
 * Tasmanian devil
 * Three-toed sloth
