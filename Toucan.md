@@ -20,12 +20,12 @@ Toucans can fly, so their enclosures should be covered in glass or [grates.](htt
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
 As of version 2.1, toucans have 7 species variants. 
 
-* Variant 0 is the toco toucan. It is black, with a white chest and throat, and a mostly orange beak.
-* Variant 1 is the keel-billed toucan. It is black, with a yellow-green chest, and a green, orange and red beak. 
-* Variant 2 is the choco toucan. It is black with a golden yellow chest, and yellow and purple beak.
-* Variant 3 is the channel-billed toucan. It is black with a yellow chest, white face and blue ring around its black beak.
-* Variant 4 is the mountain toucan. It is the most distinct species, and it is brown with a blue chest, white face and yellow tail. It is also smaller than the other species variants.
-* Variant 5 is the white-throated toucan. It is similar to the channel-billed toucan, but has a lighter chest and a yellow stripe down the top of its beak.
-* Variant 6 is the yellow-throated toucan. Similar to the choco toucan, it is black with a yellow and black striped beak, but it has a brighter throat.
+* Variant 0 is the **toco toucan**. It is black, with a white chest and throat, and a mostly orange beak.
+* Variant 1 is the **keel-billed toucan**. It is black, with a yellow-green chest, and a green, orange and red beak. 
+* Variant 2 is the **choco toucan.** It is black with a golden yellow chest, and yellow and purple beak.
+* Variant 3 is the **channel-billed toucan.** It is black with a yellow chest, white face and blue ring around its black beak.
+* Variant 4 is the **mountain toucan.** It is the most distinct species, and it is brown with a blue chest, white face and yellow tail. It is also smaller than the other species variants.
+* Variant 5 is the **white-throated toucan.** It is similar to the channel-billed toucan, but has a lighter chest and a yellow stripe down the top of its beak.
+* Variant 6 is the **yellow-throated toucan.** Similar to the choco toucan, it is black with a yellow and black striped beak, but it has a brighter throat.
 
 ### Drops
