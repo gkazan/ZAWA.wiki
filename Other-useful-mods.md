@@ -24,9 +24,15 @@ You can get Chisel [here.](https://www.curseforge.com/minecraft/mc-mods/chisel) 
 
 ### Chisel and bits
 
-**Chisel and Bits** has no relation to the last entry, but it's just as useful. Chisel and bits lets you carve up blocks to make custom slabs, fences and other decorations to your heart's content. Chisel and bits also works with many modded blocks, including Chisel's. 
+**Chisel and Bits** has no relation to the last entry, but it's just as useful. Chisel and bits lets you place and cut out pieces of whole blocks, so you can make custom details down to 1/16th of a Minecraft block. It also works with many modded blocks, including Chisel's. 
 
 You can download Chisel and Bits [here.](https://www.curseforge.com/minecraft/mc-mods/chisels-bits)
+
+### MrCrayfish's furniture mod
+
+**MrCrayfish's Furniture** adds simple, clean and modern decorations for your world. Some pieces, like ovens, cabinets and even the toilets, work like they do in real life and are great for survival players. All of the furniture blocks use vanilla textures, which means they'll use your texture pack of choice and fit right in to your builds.
+
+You can get MrCrayfish's furniture mod [here.](https://mrcrayfish.com/mods?id=cfm)
 
 ## Other animal mods
 
