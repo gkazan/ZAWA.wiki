@@ -11,7 +11,7 @@ Without additional mods installed, Tasmanian devils will spawn in **forest, taig
 With other biome mods installed, Tasmanian devils will, by default, spawn in similar forested biomes.
 
 ### Care
-Tamed tigers can use the Brush, Ball and Tire Swing [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
+Tamed Tasmanian devils can use the Brush, Ball and Tire Swing [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
 Tasmanian devils eat a [Scavenger-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Scavenger-diet) diet.
 
