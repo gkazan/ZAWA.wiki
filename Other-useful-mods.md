@@ -1,0 +1,12 @@
+ZAWA is a zoo collecting and building mod, and it goes very well with other mods and in mod packs. Just remember that **ZAWA can only be used in modpacks that are downloaded through Twitch.** This page has several mods that are often used with ZAWA.
+
+Please note that some of these mods may need extra configuration to work with ZAWA, and are not guaranteed to work on your world. The ZAWA team is not responsible for any damage done to your worlds by other mods. 
+
+## Biome and plant mods
+
+## Building mods
+
+## Other animal mods
+
+## Quality of life
+
