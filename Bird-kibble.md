@@ -10,6 +10,6 @@ Bird kibble can be used to tame:
 * [Albatross](https://github.com/0SoggyMustache0/ZAWA/wiki/Albatross)
 * [Cockatoo](https://github.com/0SoggyMustache0/ZAWA/wiki/Cockatoo)
 * [Cassowary](https://github.com/0SoggyMustache0/ZAWA/wiki/Cassowary)
-* Frigatebird
+* [Frigatebird](https://github.com/0SoggyMustache0/ZAWA/wiki/Frigatebird)
 * [Macaw](https://github.com/0SoggyMustache0/ZAWA/wiki/Macaw)
 * [Toucan](https://github.com/0SoggyMustache0/ZAWA/wiki/Toucan)
