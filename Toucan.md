@@ -8,7 +8,7 @@ Toucans are considered [x.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activit
 ### Spawning
 Without additional mods installed, toucans will spawn in **desert, savanna, jungle and forest** biomes, including hills and mutated variants. Toucans will spawn in a group of at least 4 and at most 6.
 
-With other biome mods installed, cockatoos will, by default, spawn in similar wooded and scrub biomes.
+With other biome mods installed, toucans will, by default, spawn in similar wooded and scrub biomes.
 
 ### Care
 Tamed toucans can use the Brush, Ball, Tire Swing and Bird Perch [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment) 
