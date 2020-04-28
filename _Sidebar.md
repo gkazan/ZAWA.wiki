@@ -6,7 +6,7 @@
 * [Enrichment](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 * [Animal diets](https://github.com/0SoggyMustache0/ZAWA/wiki/Diet)
 * [Drops](https://github.com/0SoggyMustache0/ZAWA/wiki/Drops)
-* Other useful mods
+* [Other useful mods](https://github.com/0SoggyMustache0/ZAWA/wiki/Other-useful-mods)
 
 **Helpful items**
 * [Animal net](https://github.com/0SoggyMustache0/ZAWA/wiki/Animal-net)
