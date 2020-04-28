@@ -1,23 +1,21 @@
-The **Black Rhinoceros** is one of two rhinoceros species in zawa, the other being the [Sumatran rhinoceros.]() Untamed rhinos are [protective](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) and may attack players who get too close to them. 
+The **Sumatran rhinoceros** is one of two rhino species in ZAWA. Sumatran rhinos are smaller than [black rhinos](https://github.com/0SoggyMustache0/ZAWA/wiki/Black-rhinoceros), and live in wooded jungles in Southeast Asia. They generally ignore players until [provoked](https://github.com/0SoggyMustache0/ZAWA/wiki/Black-rhinoceros), but will charge at an attacker. Wild [Bengal tigers](https://github.com/0SoggyMustache0/ZAWA/wiki/Bengal-tiger) will attack Sumatran rhinos.
 
 ### Summary
-Black rhinos are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Pachyderm-kibble) and bred with Pachyderm Vials.
+Sumatran rhinos are tamed with [Pachyderm Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Pachyderm-kibble) and bred with Pachyderm Vials.
 
-Black rhinos have a [normal activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
+Sumatran have a [x activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity).
 
 ### Spawning
-Without additional mods installed, black rhinos will spawn in **desert, plains and savanna** biomes, including hills and mutated variants. Rhinos are solitary, and always spawn alone.
+Without additional mods installed, Sumatran rhinos will spawn in **jungle and swampland** biomes, including hills and mutated variants. They spawn in small groups of 3-5.
 
-With other biome mods installed, black rhinos will, by default, spawn in similar grassland biomes.
+With other biome mods installed, Sumatran rhinos will, by default, spawn in similar tropical forest biomes.
 
 ### Care
 
-Tamed black rhinos can use the Brush, Salt Lick, Ball, Tire Swing and Enrichment Ball [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
+Tamed Sumatran rhinos can use the Brush, Salt Lick, Ball, Tire Swing and Enrichment Ball [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
-Black rhinos eat a [Grazer-type diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Grazer-diet)
+Sumatran rhinos eat a [Leaf-eater diet.](https://github.com/0SoggyMustache0/ZAWA/wiki/Leaf-eater-diet)
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-Black rhinos have four variants. They are not sexually dimorphic.
 
 ### Drops
-When killed, black rhinos can drop [Large Meat.](https://github.com/0SoggyMustache0/ZAWA/wiki/Large-meat)
