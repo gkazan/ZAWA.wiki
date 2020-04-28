@@ -18,9 +18,15 @@ You can read more about the Fairy Lights mod and download it [here.](https://www
 ![](https://i.imgur.com/9Rvl548.png)
 _(image by VakyPanda)_
 
-**Chisel** is a simple idea with a huge impact. Chisel adds hundreds of new variations for vanilla blocks to spice up your buildings, and it's easy (and balanced) in a survival world, too. If you're getting a little bored of vanilla planks, stone bricks and glass, or just want something a little more modern for your zoo, Chisel is a great mod to try out.
+**Chisel** is a simple idea with a huge impact. Chisel adds hundreds of new variations for vanilla blocks to spice up your buildings, and it's easy to use (and balanced) in a survival world, too. If you're getting a little bored of vanilla planks, stone bricks and glass, or just want something a little more modern for your zoo, Chisel is a great mod to try out.
 
 You can get Chisel [here.](https://www.curseforge.com/minecraft/mc-mods/chisel) You'll also need [ConnectedTexturesMod](https://www.curseforge.com/minecraft/mc-mods/ctm) for it to work properly. 
+
+### Chisel and bits
+
+**Chisel and Bits** has no relation to the last entry, but it's just as useful. Chisel and bits lets you carve up blocks to make custom slabs, fences and other decorations to your heart's content. Chisel and bits also works with many modded blocks, including Chisel's. 
+
+You can download Chisel and Bits [here.](https://www.curseforge.com/minecraft/mc-mods/chisels-bits)
 
 ## Other animal mods
 
