@@ -7,6 +7,12 @@ For ZAWA addons, see [this page.]()
 ## Biome and plant mods
 
 ## Building mods
+![](https://i.imgur.com/9Rvl548.png)
+If you see buildings or exhibits with ropes or lettered signs, chances are they're from the **Fairy Lights Mod.** Fairy lights adds lots of festive, themed hanging lights that are great for spicing up outdoor areas and gift shops. Their "letter bunting" blocks are great for signs, but blank letter buntings are even better as ropes on fences or in animal exhibits. 
+
+You can read more about the Fairy Lights mod and download it [here.](https://www.curseforge.com/minecraft/mc-mods/fairy-lights)
+
+_(image by VakyPanda)_
 
 ## Other animal mods
 
