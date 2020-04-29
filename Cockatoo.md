@@ -1,3 +1,6 @@
+![](https://i.imgur.com/Z9GoJfL.png)
+_(exhibit by fiskeorn)_
+
 **Cockatoos** are medium-sized parrots native to Australia and Oceania. In the ZAWA mod, they spawn in arid and forested biomes. As of version 2.1, if [provoked,](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) wild cockatoos will attack players.
 
 In version 2.1, they received a model update and several new species variants.
