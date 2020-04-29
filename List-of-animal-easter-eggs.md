@@ -27,6 +27,7 @@ Naming a rat **Remy** will give it blue fur and a chef's hat. This is a referenc
 Naming a platypus **Perry** will give it blue fur and a hat. This is in reference to the cartoon Phineas and Ferb.
 
 ### Red panda
+![](https://i.imgur.com/A1uFlhHg.png)
 
 Naming a red panda **MasterShifu** will give it a Chinese-style cloak and a special fur color. This is a reference to the movie **Kung Fu Panda.**
 
