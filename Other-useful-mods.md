@@ -23,6 +23,8 @@ _(image by VakyPanda)_
 You can get Chisel [here.](https://www.curseforge.com/minecraft/mc-mods/chisel) You'll also need [ConnectedTexturesMod](https://www.curseforge.com/minecraft/mc-mods/ctm) for it to work properly. 
 
 ### Chisel and bits
+![](https://i.imgur.com/p7rj0gO.png)
+_(image by snappy_man)_
 
 **Chisel and Bits** has no relation to the last entry, but it's just as useful. Chisel and bits lets you place and cut out pieces of whole blocks, so you can make custom details down to 1/16th of a Minecraft block. It also works with many modded blocks, including Chisel's. 
 
