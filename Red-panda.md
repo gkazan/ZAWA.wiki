@@ -1,3 +1,6 @@
+![](https://i.imgur.com/7pUAiIug.png)
+_(exhibit by Lysaell)_
+
 **Red pandas** are small, stocky carnivores native to the mountains of Eastern Asia. They are SoggyMoustache's favorite animal in the mod.
 
 ### Summary
