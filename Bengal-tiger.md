@@ -1,4 +1,9 @@
-The **Bengal Tiger** is one of the largest big cats in the world, and lives in grasslands and woodlands where its stripes give it good camouflage. Wild tigers are [aggressive](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) towards players and are very dangerous if encountered without a weapon or armor. Wild tigers prey on almost all other Asian animals: [Asian elephants](https://github.com/0SoggyMustache0/ZAWA/wiki/Asian-elephant), [gaur,](https://github.com/0SoggyMustache0/ZAWA/wiki/Gaur) [Indian pangolins,](https://github.com/0SoggyMustache0/ZAWA/wiki/Indian-pangolin) Sumatran rhinoceroses, and brown rats. They will also attack NPCs.
+![](https://i.imgur.com/4SToNof.png)
+_(exhibit by Lysaell)_
+
+The **Bengal Tiger** is one of the largest big cats in the world, and lives in grasslands and woodlands where its stripes give it good camouflage. Wild tigers are [aggressive](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) towards players and are very dangerous if encountered without a weapon or armor. 
+
+Wild tigers prey on almost all other Asian animals: [Asian elephants](https://github.com/0SoggyMustache0/ZAWA/wiki/Asian-elephant), [gaur,](https://github.com/0SoggyMustache0/ZAWA/wiki/Gaur) [Indian pangolins,](https://github.com/0SoggyMustache0/ZAWA/wiki/Indian-pangolin) Sumatran rhinoceroses, and brown rats. They will also attack NPCs.
 
 ### Summary
 Bengal tigers are tamed with [Big Cat Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Big-cat-kibble) and bred with Big Cat Vials.
