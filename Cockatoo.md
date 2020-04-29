@@ -23,7 +23,7 @@ Cockatoos eat a [Parrot-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Parro
 Cockatoos can fly, so their enclosures should be covered in glass or [grates.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bars)
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-As of version 2.1, cockatoos have 10 species variants, some of which are sexually dimorphic. 
+As of version 2.1, cockatoos have 10 species variants, some of which are sexually dimorphic. They can be split into two groups: long-crested, and short-crested. Most short-crested cockatoos have different male and female textures, and the darker colored ones can be identified by the color under their tail.
 
 * Variant 0 is the **sulfur-crested cockatoo.** They are white with a yellow crest and wings.
 * Variant 1 is the **palm cockatoo.** They are dark blue with a pink face.
