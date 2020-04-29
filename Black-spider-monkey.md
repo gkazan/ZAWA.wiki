@@ -1,3 +1,6 @@
+![](https://i.imgur.com/guQxdRf.png)
+_(exhibit by Lysaell)_
+
 The **Black Spider Monkey** is a medium-sized New World primate. They are mostly arboreal, and live in places with lots of tall trees. They are preyed on by jaguars, green anacondas, and harpy eagles. 
 
 ### Summary
