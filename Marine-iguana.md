@@ -1,4 +1,7 @@
-**Marine iguanas** are large, marine reptiles: the only true marine lizard in the world. Marine iguanas dive to eat kelp and algae in the Galapagos islands. 
+![](https://i.imgur.com/BD1wxgP.png)
+_(exhibit by Lysaell)_
+
+**Marine iguanas** are large, marine reptiles: they are also the only true marine lizard in the world. Marine iguanas dive to eat kelp and algae in the Galapagos islands. 
 
 ### Summary
 Marine iguanas are tamed with [Crocodile Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Crocodile-kibble) and bred with Crocodile Vials.
