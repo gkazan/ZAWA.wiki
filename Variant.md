@@ -4,6 +4,8 @@ A **Variant (misspelled varient in files)** is the skin or texture used by an an
 
 **Species variants** are for an animal that represents several different species. Animals like [cichlids]() or [macaws](https://github.com/0SoggyMustache0/ZAWA/wiki/Macaw) have multiple real-life animal species represented by a ZAWA mob. Different species variants can be different sizes, and some are also sexually dimorphic. 
 
+If an animal has species variants, you can select what spawns. With a spawn egg in hand, **shift right-click without looking at a block and the name of the species that will spawn will pop up.** This works for all animals, in both ZAWA and addons, that have separate species variants defined in the [data book](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books#data-book) JSON. 
+
 Both kinds of animal variant can breed with each other, and the offspring will be one of the parent variants.
 
 Some animals, like [bengal tigers]() and [moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose) have **breeding-only variants** that can only be obtained by breeding two tamed animals.
