@@ -31,7 +31,7 @@ As of version 2.1, cockatoos have 10 species variants, some of which are sexuall
 * Variant 3 is the **Major Mitchell's cockatoo.** They are pink with white wings and a white and red crest.
 * Variant 4 is the **umbrella cockatoo.** They are all white.
 * Variant 5 is the **galah.** They are pink with gray wings and a cream-colored crest.
-* Variant 6 is the **red-tailed black cockatoo.** They are sexually dimorphic: the male is all black, and the female is black with gold spots. Both have bright red tails, but the female's is more orange.
+* Variant 6 is the **red-tailed black cockatoo.** They are sexually dimorphic: the male is all black, and the female is black with gold spots. Both have red tails, but the female's has orange and yellow stripes.
 * Variant 7 is the **yellow-tailed black cockatoo.** They are sexually dimorphic: the male is mostly black with a red eye ring, and the female has lighter spots on the chest and wings, as well as having a dark eye ring. Both have bright yellow cheeks and a yellow tail.
 * Variant 8 is the Carnaby's black cockatoo, or **white-cheeked cockatoo.** They are sexually dimorphic: the male is mostly black, and the female has lighter spots on the chest and tail. Both have a white tail and cheeks.
 * Variant 9 is the **gang-gang cockatoo.** They are sexually dimorphic: the male is gray with a bright red head, while the female is pink-gray. 
