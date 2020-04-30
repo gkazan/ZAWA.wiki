@@ -9,7 +9,7 @@ All screenshots on this page were taken by Lysaell.
 ### All animals
 ![](https://i.imgur.com/QgxIxEP.png)
 
-Naming any animal **Soggy** will keep its regular texture, but cause it to cycle through a rainbow of colors. This is a reference to SoggyMoustache, ZAWA's coder.
+Naming any animal **Soggy** will keep its regular texture, but cause it to cycle through a rainbow of colors. This is a reference to SoggyMustache, ZAWA's coder.
 
 ### African lion
 ![](https://i.imgur.com/7YnZf7i.png)
