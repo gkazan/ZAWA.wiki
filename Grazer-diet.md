@@ -7,10 +7,10 @@ As well as eating wheat and some fruit, grazing animals can eat off of grass blo
 Without additional mods, grazing animals can eat **melon, hay, hay bales, pumpkins, and graze on fresh grass.**
 
 Grazing animals are usually large herbivores. The grazing animals in ZAWA are currently:
-* American bison
-* Black rhinoceros
-* Gaur
-* Grevy's zebra
-* Moose
-* Red kangaroo
-* Sumatran rhinoceros
+* [American bison](https://github.com/0SoggyMustache0/ZAWA/wiki/American-bison)
+* [Black rhinoceros](https://github.com/0SoggyMustache0/ZAWA/wiki/Black-rhinoceros)
+* [Gaur](https://github.com/0SoggyMustache0/ZAWA/wiki/Gaur)
+* [Grevy's zebra](https://github.com/0SoggyMustache0/ZAWA/wiki/Grevy's-zebra)
+* [Moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose)
+* [Red kangaroo](https://github.com/0SoggyMustache0/ZAWA/wiki/Red-kangaroo)
+* [Sumatran rhinoceros](https://github.com/0SoggyMustache0/ZAWA/wiki/Sumatran-rhinoceros)
