@@ -4,7 +4,7 @@
 
 As well as eating wheat and some fruit, grazing animals can eat off of grass blocks like vanilla sheep.
 
-Without additional mods, grazing animals can eat **melon, hay, hay bales, pumpkins, and graze on fresh grass.**
+Without additional mods, grazing animals can eat **melon, hay, hay bales, and pumpkins.**
 
 Grazing animals are usually large herbivores. The grazing animals in ZAWA are currently:
 * [American bison](https://github.com/0SoggyMustache0/ZAWA/wiki/American-bison)
