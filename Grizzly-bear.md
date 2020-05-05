@@ -1,3 +1,6 @@
+![](https://i.imgur.com/TneJmP4.png)
+_(exhibit by diplodorkos)_
+
 **Grizzly bears** or **brown bears** are the second largest species of bear in the world, after [polar bears.](https://github.com/0SoggyMustache0/ZAWA/wiki/Polar-bear) Grizzly bears are native to North America. Wild grizzlies are [protective](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression), and will attack players who get too close to them, but they will not actively seek out and attack players. They deal heavy damage and can kill a player in two to three hits on higher difficulties. 
 
 Grizzly bears also prey on other mobs. Wild grizzlies will attack [moose,](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose) [bison,](https://github.com/0SoggyMustache0/ZAWA/wiki/American-bison) [brown rats](https://github.com/0SoggyMustache0/ZAWA/wiki/Brown-rat) and [salmon.](https://github.com/0SoggyMustache0/ZAWA/wiki/Sockeye-salmon) They will also attack all vanilla mobs, including villagers.
