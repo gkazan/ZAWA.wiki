@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/QHQRByI.png)
 _(exhibit by TheCaptain13)_
 
-**Red kangaroos** are the world's largest marsupial. In ZAWA, they live in desert, mesa and savanna biomes. Tasmanian devils may attack wild kangaroos. Wild kangaroos are [protective](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) and will attack players who come too close to them, or hit them.
+**Red kangaroos** are the world's largest marsupial. In ZAWA, they live in desert, mesa and savanna biomes. [Tasmanian devils](https://github.com/0SoggyMustache0/ZAWA/wiki/Tasmanian-devil) may attack wild kangaroos. Wild kangaroos are [protective](https://github.com/0SoggyMustache0/ZAWA/wiki/Aggression) and will attack players who come too close to them, or hit them.
 
 Red kangaroos received a model update in version 2.0.
 
