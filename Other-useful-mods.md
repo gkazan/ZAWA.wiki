@@ -6,7 +6,7 @@ For ZAWA addons, see [this page.]()
 
 ## Biome and plant mods
 ### Pam's Harvestcraft
-Do you raise picky animals? Is getting apples to craft kibble a chore for you? Look no further: Harvestcraft is your new best farming friend. This mod adds dozens of new food crops, including fruit trees and even desert plants. For particular carnivores, Harvestcraft also brings lots of new fish and meat options to the dining table. 
+Do you raise picky animals? Is getting apples to craft kibble a chore for you? Look no further: **Harvestcraft** is your new best farming friend. This mod adds dozens of new food crops, including farmable fruit trees to get those pesky apples. For particular carnivores, Harvestcraft also brings lots of new fish and meat options to the dining table. 
 
 This mod has built-in compatibility with ZAWA, and many of its items are specifically coded in to work well with ZAWA's diet system. 
 
@@ -44,6 +44,10 @@ You can download Chisel and Bits [here.](https://www.curseforge.com/minecraft/mc
 You can get MrCrayfish's furniture mod [here.](https://mrcrayfish.com/mods?id=cfm)
 
 ## Other animal mods
+### Simply cats
+**Simply Cats** is a mod by one of ZAWA's artists, Mnesikos, that gives cats a new, and deceptively complex, coat of paint. With over 250,000 possible coat colors, realistic genetics, and adorable meowing kittens, Simply Cats is a lightweight must-have for any animal loving player.
+
+You can get Simply Cats [here](https://www.curseforge.com/minecraft/mc-mods/simply-cats).
 
 ## Quality of life
 
