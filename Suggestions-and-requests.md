@@ -1,4 +1,4 @@
-This page keeps track of frequently requested features and suggestions, and why we won't implement them or why they may be added in the future. If you are linked this page, you probably requested something on this page.
+This page keeps track of frequently requested features and suggestions, and why we won't implement them or why they may be added in the future. If you are linked this page, you probably requested something we've seen a lot.
 
 If you read through this page and what you'd like to suggest isn't listed, you can leave a feature request on the [issues page.](https://github.com/0SoggyMustache0/ZAWA/issues)
 
@@ -14,6 +14,8 @@ Remember **do not request animals**.
 
 **Tweaks to the default target or aggression options** are always welcome, as long as they're justified: if an animal is more aggressive than it is in-game, or it preys on an animal in the wild and not in the mod, please tell ZAWA team on the discord. 
 
+**Zookeeper outfits** for players may be added in a future update. They will likely by dyeable. 
+
 ### Common (rejected) ideas
 
 **Guest or visitor NPCs** will not be added. They do not fit with the survival experience of the mod, and for creative players, zoo patrons can be added with [CustomNPCs.](https://www.curseforge.com/minecraft/mc-mods/custom-npcs)
@@ -25,4 +27,6 @@ Remember **do not request animals**.
 **Riding animals such as big cats** will not be added. Would you ride a tiger in real life? No. You'd lose a hand. Stop asking.
 
 No more **albino, leucistic or melanistic animals** will be added to the mod. Animals like [tigers](https://github.com/0SoggyMustache0/ZAWA/wiki/Bengal-tiger), [jaguars](https://github.com/0SoggyMustache0/ZAWA/wiki/Jaguar), [moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose) and [bison](https://github.com/0SoggyMustache0/ZAWA/wiki/American-bison) that frequently, naturally occur as color mutations, or are popular in zoos as color mutations, already have these variants added as rare spawns or breeding-only variants.
+
+**Wing clipping** will not be an option for flying birds. In many situations, wing clipping is a temporary and dangerous solution to behavioral problems with birds, that can cause obesity, depression, and aggression towards other animals and keepers. Birds with clipped wings can also severely injure themselves while panicking or trying to escape predators. To prevent your tamed birds from flying out of enclosures, you can cover the tops with glass or [grate blocks.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bar-grates)
 
