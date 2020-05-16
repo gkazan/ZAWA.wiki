@@ -4,13 +4,17 @@ If you read through this page and what you'd like to suggest isn't listed, you c
 
 If you are coming here with a bug or issue, report it directly to the [issue tracker.](https://github.com/0SoggyMustache0/ZAWA/issues)
 
-Remember **do not request animals**. 
+Remember **do not request animals or fisk will beat you with a chair**. 
 
 ### Added suggestions
 
 **Nocturnal sleep cycles** for animals are a configurable option as of version 2.1. The tag to enable nocturnal behavior can be added to each individual animal's JSON file. Please see the [addon page](https://github.com/0SoggyMustache0/ZAWA/blob/master/AddonCreation/AnimalPack.md) for help with this.
 
-**Water bowls** for smaller or drowning-prone animals will be added in version 2.1. 
+**Water bowls** for smaller or drowning-prone animals will be added in version 2.1.
+
+**Selecting variants with a spawn egg** has been possible since version 2.0. Please see the [variant](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant) page for details.
+
+**Animal information books** have been added as of version 2.0. To see a little bit of information on an animal (either your own tamed zoo animal or a wild animal), go to the third page of your [data book.](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books#data-book)
 
 ### Possible future features
 
@@ -18,7 +22,13 @@ Remember **do not request animals**.
 
 **Zookeeper outfits** for players may be added in a future update. They will likely by dyeable. 
 
+**More enrichment for water animals** is in the works. Hold tight!
+
+**Plushies** are added with every major update. Please stop asking specifically for them: almost everything that is asked for is either finished for a future update or planned for one. 
+
 ### Common (rejected) ideas
+
+**Animal remodels** are done at ZAWA team's discretion. Because of the amount of assets required for a remodel, choices about which animals to rework are difficult, and made very conservatively. If you'd like to know the process behind a remodel, and learn ten new swear words, ping Fisk in the discord.
 
 **Spawning tweaks** can and should be made by the player.
 
@@ -36,7 +46,6 @@ No more **albino, leucistic or melanistic variants** will be retroactively added
 
 **Wing clipping** will not be an option for flying birds. In many situations, wing clipping is a temporary and dangerous solution to behavioral problems with birds, that can cause obesity, depression, and aggression towards other animals and keepers. Birds with clipped wings can also severely injure themselves while panicking or trying to escape predators. To prevent your tamed birds from flying out of enclosures, you can cover the tops with glass or [grate blocks.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bar-grates)
 
-Recipes involving, or additional **animal meat or hide drops** will generally not be added. ZAWA team would like the mod to focus on conservation, and unless it's out of necessity, we don't want to promote killing animals for their skins or horns.
+Recipes involving, or additional **animal meat or hide drops** will generally not be added. This includes armor, weapons and decorations. ZAWA team would like the mod to focus on conservation, and unless it's out of necessity, we don't want to promote killing animals for their skins or horns.
 
-
-
+**De-aging animals** or keeping babies as babies will not be added: the [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) mod adds a similar feature that works on ZAWA animals. 
