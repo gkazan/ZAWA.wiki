@@ -2,6 +2,8 @@ This page keeps track of frequently requested features and suggestions, and why 
 
 If you read through this page and what you'd like to suggest isn't listed, you can leave a feature request on the [issues page.](https://github.com/0SoggyMustache0/ZAWA/issues)
 
+If you are coming here with a bug or issue, report it directly to the [issue tracker.](https://github.com/0SoggyMustache0/ZAWA/issues)
+
 Remember **do not request animals**. 
 
 ### Added suggestions
@@ -18,6 +20,8 @@ Remember **do not request animals**.
 
 ### Common (rejected) ideas
 
+**Spawning tweaks** can and should be made by the player.
+
 **Guest or visitor NPCs** will not be added. They do not fit with the survival experience of the mod, and for creative players, zoo patrons can be added with [CustomNPCs.](https://www.curseforge.com/minecraft/mc-mods/custom-npcs)
 
 **Complex animal AI,** such as rain avoidance, shelter seeking and other small behaviors will not be added. ZAWA animals already use fairly sophisticated AI, and any more may cause issues for servers and lower-end computers.
@@ -26,7 +30,13 @@ Remember **do not request animals**.
 
 **Riding animals such as big cats** will not be added. Would you ride a tiger in real life? No. You'd lose a hand. Stop asking.
 
-No more **albino, leucistic or melanistic animals** will be added to the mod. Animals like [tigers](https://github.com/0SoggyMustache0/ZAWA/wiki/Bengal-tiger), [jaguars](https://github.com/0SoggyMustache0/ZAWA/wiki/Jaguar), [moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose) and [bison](https://github.com/0SoggyMustache0/ZAWA/wiki/American-bison) that frequently, naturally occur as color mutations, or are popular in zoos as color mutations, already have these variants added as rare spawns or breeding-only variants.
+**Animal hybrids** like ligers will not be added. ZAWA team doesn't support crossbreeding for novelty, and urges players to focus on animal conservation instead.
+
+No more **albino, leucistic or melanistic variants** will be retroactively added to current animals. Animals like [tigers](https://github.com/0SoggyMustache0/ZAWA/wiki/Bengal-tiger), [jaguars](https://github.com/0SoggyMustache0/ZAWA/wiki/Jaguar), [moose](https://github.com/0SoggyMustache0/ZAWA/wiki/Moose) and [bison](https://github.com/0SoggyMustache0/ZAWA/wiki/American-bison) that frequently, naturally occur as color mutations, or are popular in zoos as color mutations, already have these variants added as rare spawns or breeding-only variants.
 
 **Wing clipping** will not be an option for flying birds. In many situations, wing clipping is a temporary and dangerous solution to behavioral problems with birds, that can cause obesity, depression, and aggression towards other animals and keepers. Birds with clipped wings can also severely injure themselves while panicking or trying to escape predators. To prevent your tamed birds from flying out of enclosures, you can cover the tops with glass or [grate blocks.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bar-grates)
+
+Recipes involving, or additional **animal meat or hide drops** will generally not be added. ZAWA team would like the mod to focus on conservation, and unless it's out of necessity, we don't want to promote killing animals for their skins or horns.
+
+
 
