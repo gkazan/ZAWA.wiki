@@ -13,7 +13,7 @@ With other biome mods installed, toucans will, by default, spawn in similar wood
 ### Care
 Tamed toucans can use the Brush, Ball, Tire Swing and Bird Perch [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment) 
 
-Toucans eat a [Parrot-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Parrot-diet) diet.
+As of version 2.1, toucans eat a [Herbivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Herbivore-diet) diet. In earlier versions, they eat a [Parrot-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Parrot-diet) diet.
 
 Toucans can fly, so their enclosures should be covered in glass or [grates.](https://github.com/0SoggyMustache0/ZAWA/wiki/Bars)
 
