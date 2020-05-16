@@ -8,7 +8,7 @@ Coconut crabs are considered [calm.](https://github.com/0SoggyMustache0/ZAWA/wik
 ### Spawning
 Without additional mods installed, coconut crabs will spawn **on beaches.** They spawn in small groups of 2-4.
 
-With other biome mods installed, coconut will, by default, spawn on other beach biomes.
+With other biome mods installed, coconut crabs will, by default, spawn on other beach biomes.
 
 ### Care
 
