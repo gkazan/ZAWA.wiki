@@ -5,6 +5,13 @@ Please note that some of these mods may need extra configuration to work with ZA
 For ZAWA addons, see [this page.]()
 
 ## Biome and plant mods
+### Pam's Harvestcraft
+Do you raise picky animals? Is getting apples to craft kibble a chore for you? Look no further: Harvestcraft is your new best farming friend. This mod adds dozens of new food crops, including fruit trees and even desert plants. For particular carnivores, Harvestcraft also brings lots of new fish and meat options to the dining table. 
+
+This mod has built-in compatibility with ZAWA, and many of its items are specifically coded in to work well with ZAWA's diet system. 
+
+You can get Harvestcraft [here](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft).
+
 
 ## Building mods
 ### Fairy Lights
