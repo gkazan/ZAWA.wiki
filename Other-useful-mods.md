@@ -47,6 +47,7 @@ You can get MrCrayfish's furniture mod [here.](https://mrcrayfish.com/mods?id=cf
 ### Simply cats
 ![](https://i.imgur.com/ZsKp0a7.png)
 _(image by VakyPanda)_
+
 **Simply Cats** is a mod by one of ZAWA's artists, Mnesikos, that gives cats a new, and deceptively complex, coat of paint. With realistic genetics, adorable meowing kittens, and over 250,000 possible unique cat colors, Simply Cats is a lightweight must-have for any animal loving player.
 
 You can get Simply Cats [here](https://www.curseforge.com/minecraft/mc-mods/simply-cats).
