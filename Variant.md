@@ -10,6 +10,6 @@ Some animals, like [bengal tigers]() and [moose](https://github.com/0SoggyMustac
 ### Species variants
 **Species variants** are for an animal that represents several different species. Animals like [cichlids]() or [macaws](https://github.com/0SoggyMustache0/ZAWA/wiki/Macaw) have multiple real-life animal species represented by a ZAWA mob. Different species variants can be different sizes, and some are also sexually dimorphic. 
 
-If an animal has species variants, you can select what spawns. With a spawn egg in hand, **shift right-click without looking at a block and the name of the species that will spawn will pop up.** 
+If an animal has species variants, you can choose what spawns. With a spawn egg in hand, **shift right-click without looking at a block and the name of the species that will spawn will pop up.** Using the spawn egg after this will spawn the species you selected.
 
 This works for all animals, in both ZAWA and addons, that have separate species variants defined in the [data book](https://github.com/0SoggyMustache0/ZAWA/wiki/Guide-Books#data-book) JSON. 
