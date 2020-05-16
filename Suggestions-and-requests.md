@@ -6,9 +6,11 @@ Remember **do not request animals**.
 
 ### Added suggestions
 
-### Possible future features
+**Nocturnal sleep cycles** for animals are a configurable option as of version 2.1. The tag to enable nocturnal behavior can be added to each individual animal's JSON file. Please see the [addon page](https://github.com/0SoggyMustache0/ZAWA/blob/master/AddonCreation/AnimalPack.md) for help with this.
 
-**Nocturnal sleep cycles** for animals may be added in the future, but will not be a default option. They will be configurable and can be turned on by players or addon creators in mod configuration.
+**Water bowls** for smaller or drowning-prone animals will be added in version 2.1. 
+
+### Possible future features
 
 ### Common (rejected) ideas
 
