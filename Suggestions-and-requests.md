@@ -18,5 +18,7 @@ Remember **do not request animals**.
 
 **Complex animal AI,** such as rain avoidance, shelter seeking and other small behaviors will not be added. ZAWA animals already use fairly sophisticated AI, and any more may cause issues for servers and lower-end computers.
 
+**Complex animal training** will also not be added for this reason.
+
 **Riding animals such as big cats** will not be added. Would you ride a tiger in real life? No. You'd lose a hand. Stop asking.
 
