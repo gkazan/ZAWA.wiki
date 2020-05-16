@@ -15,3 +15,8 @@ Remember **do not request animals**.
 ### Common (rejected) ideas
 
 **Guest or visitor NPCs** will not be added. They do not fit with the survival experience of the mod, and for creative players, zoo patrons can be added with [CustomNPCs.](https://www.curseforge.com/minecraft/mc-mods/custom-npcs)
+
+**Complex animal AI,** such as rain avoidance, shelter seeking and other small behaviors will not be added. ZAWA animals already use fairly sophisticated AI, and any more may cause issues for servers and lower-end computers.
+
+**Riding animals such as big cats** will not be added. Would you ride a tiger in real life? No. You'd lose a hand. Stop asking.
+
