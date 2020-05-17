@@ -49,3 +49,5 @@ No more **albino, leucistic or melanistic variants** will be retroactively added
 Recipes involving, or additional **animal meat or hide drops** will generally not be added. This includes armor, weapons and decorations. ZAWA team would like the mod to focus on conservation, and unless it's out of necessity, we don't want to promote killing animals for their skins or horns.
 
 **De-aging animals** or keeping babies as babies will not be added: the [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) mod adds a similar feature that works on ZAWA animals. 
+
+**Animal poop** will not be added. Please stop asking.
