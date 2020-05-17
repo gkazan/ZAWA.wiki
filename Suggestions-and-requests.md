@@ -4,7 +4,7 @@ If you read through this page and what you'd like to suggest isn't listed, you c
 
 If you are coming here with a bug or issue, report it directly to the [issue tracker.](https://github.com/0SoggyMustache0/ZAWA/issues)
 
-Remember **do not request animals or fisk will beat you with a chair**. 
+Remember **do not request animals or Fisk will beat you with a chair**. 
 
 ### Added suggestions
 
