@@ -10,7 +10,7 @@ Remember **do not request animals or Fisk will beat you with a chair**.
 
 **Nocturnal sleep cycles** for animals are a configurable option as of version 2.1. The tag to enable nocturnal behavior can be added to each individual animal's JSON file. Please see the [addon page](https://github.com/0SoggyMustache0/ZAWA/blob/master/AddonCreation/AnimalPack.md) for help with this.
 
-**Water bowls** for smaller or drowning-prone animals will be added in version 2.1.
+**Water bowls** for smaller or drowning-prone animals will be added in version 2.1. This means players no longer have to put full water blocks in enclosures, or use cauldrons.
 
 **Selecting variants with a spawn egg** has been possible since version 2.0. Please see the [variant](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant) page for details.
 
