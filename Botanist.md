@@ -2,4 +2,4 @@
 
 By default, the only vanilla biome botanists will spawn in is **mutated plains.** With additional biome mods installed, they will spawn in flowered or flower-themed biomes, like [Biomes O' Plenty's]() flower fields and cherry blossom groves.
 
-Players can trade [coins]() to botanists for decorative plants and coral. They use the vanilla villager trading system, so prices on their trades will vary. 
+Players can trade [coins](https://github.com/0SoggyMustache0/ZAWA/wiki/Coin) to botanists for decorative plants and coral. They use the vanilla villager trading system, so prices on their trades will vary. 
