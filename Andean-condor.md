@@ -18,6 +18,6 @@ Tamed condors can use the Brush, Ball and Tire Swing [enrichments.](https://gith
 Albatrosses eat a [Scavenger-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Scavenger-diet) diet.
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-
+As of version 2.1, condors have 4 adult variants. They are all sexually dimorphic: male condors have a large, fleshy crest on top of their heads. 
 
 ### Drops
