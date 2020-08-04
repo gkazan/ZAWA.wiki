@@ -5,6 +5,8 @@ _(image by b3ugaz)_
 
 To craft a zoo sign, you will need **a Painting, an Ink Sac and a Kibble.** 
 
+All of the zoo signs are available [here](https://imgur.com/a/SBBF6PZ) on Imgur to use with the Online Picture Frames mod, courteousy of the artist (fisk). The maps can be seen [here](https://imgur.com/a/PR5HRSM). 
+
 ![](https://i.imgur.com/sFeOQpA.png)
 
 There are a total of 34 sign designs that can be placed. To choose a specific sign, **shift-right click** a block while holding the item. To pick another sign, break the entity and try again. Like vanilla paintings, the size of zoo sign that is placed depends on the blocks around it.
@@ -57,6 +59,4 @@ _(note: the black glitching on the transparent signs is not intentional and will
 ### 4 x 2 Signs
 ![](https://i.imgur.com/64v4ZNU.png)
 * "Monkey pastel" entrance sign
-
-All of the zoo signs are available [here](https://imgur.com/a/SBBF6PZ) on Imgur to use with the Online Picture Frames mod, courteousy of the artist (fisk). These versions can be scaled as needed.
 
