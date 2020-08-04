@@ -58,5 +58,5 @@ _(note: the black glitching on the transparent signs is not intentional and will
 ![](https://i.imgur.com/64v4ZNU.png)
 * "Monkey pastel" entrance sign
 
-All of the zoo signs are available here on Imgur to use with the Online Picture Frames mod, courteousy of the artist (fisk). These versions can be scaled as needed.
+All of the zoo signs are available [here](https://imgur.com/a/SBBF6PZ) on Imgur to use with the Online Picture Frames mod, courteousy of the artist (fisk). These versions can be scaled as needed.
 
